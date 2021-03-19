@@ -1,0 +1,15 @@
+/*!
+ * Bootstrap Reboot v4.5.3 (https://getbootstrap.com/)
+ * Copyright 2011-2020 The Bootstrap Authors
+ * Copyright 2011-2020 Twitter, Inc.
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+ * Forked from Normalize.css, licensed MIT (https://github.com/necolas/normalize.css/blob/master/LICENSE.md)
+ */
+*,::after,::before{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}footer,header,main{display:block}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans',sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji';font-size:1rem;font-weight:400;line-height:1.5;margin:0;text-align:left;color:#212529;background-color:#fff}code{font-family:SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;font-size:1em}
+/*!
+ * Bootstrap Grid v4.5.3 (https://getbootstrap.com/)
+ * Copyright 2011-2020 The Bootstrap Authors
+ * Copyright 2011-2020 Twitter, Inc.
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+ */
+html{-ms-overflow-style:scrollbar;display:flex}::after,::before{box-sizing:inherit}.container{width:100%;margin-right:auto;margin-left:auto;padding-right:15px;padding-left:15px}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}*,:after,:before,html{box-sizing:border-box}:active,:focus{outline:0}body{display:flex;flex-direction:column;width:100%;min-height:100vh}.footer,.header{width:100%;flex-shrink:0}main{flex-grow:1}.responsive-marker{font-size:14px;line-height:30px;position:fixed;z-index:500;right:10px;bottom:10px;display:none;width:30px;height:30px;text-align:center;pointer-events:none;color:#fff;border-radius:50%;background:rgba(0,0,0,.63)}@media (max-width:1199.98px){.responsive-marker{display:block}}.responsive-marker__item--lg{display:none}@media (max-width:1199.98px){.responsive-marker__item--lg{display:block}}@media (max-width:991.98px){.responsive-marker__item--lg{display:none}}.responsive-marker__item--md{display:none}@media (max-width:991.98px){.responsive-marker__item--md{display:block}}@media (max-width:767.98px){.responsive-marker__item--md{display:none}}.responsive-marker__item--sm{display:none}@media (max-width:767.98px){.responsive-marker__item--sm{display:block}}@media (max-width:575.98px){.responsive-marker__item--sm{display:none}}.responsive-marker__item--xs{display:none}@media (max-width:575.98px){.responsive-marker__item--xs{display:block}}.resolution-marker{font-size:14px;line-height:30px;position:fixed;z-index:500;right:45px;bottom:10px;display:none;height:30px;padding:0 15px;text-align:center;pointer-events:none;color:#fff;border-radius:15px;background:rgba(0,0,0,.63)}@media (max-width:1199.98px){.resolution-marker{display:block}}
