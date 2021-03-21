@@ -132,7 +132,7 @@ function TinyPngTask() {
     return gulp.src(paths.images.src)
         .pipe(plumber())
         .pipe(newer(paths.images.dest))
-        .pipe(tinpng('1n9UL-m3FoRoJ-nq24hbAJmuR1pl_wls'))
+        // .pipe(tinpng('1n9UL-m3FoRoJ-nq24hbAJmuR1pl_wls'))
         .pipe(gulp.dest(paths.images.dest))
 }
 

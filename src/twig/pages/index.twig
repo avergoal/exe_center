@@ -4,7 +4,151 @@
 
 {% block content %}
 
-   {% include '../blocks/' %}
+{#   {% include '../blocks/' %}#}
+
+
+   <section class="main">
+      <div class="container">
+         <div class="row">
+            <div class="main-entry">
+               <h1 class="main-entry-title">
+                  Игры с мгновенным<br>
+                  доступом
+               </h1>
+               <!-- /.main-entry-title -->
+               <p class="main-entry-description">
+                  Играйте на любой платформе прямо в бразуере, без регистрации,<br>
+                  установки и дополнительных условий.
+               </p>
+               <!-- /.main-entry-description -->
+            </div>
+            <!-- /.main-entry -->
+            <div class="main-info">
+               <div class="main-info-item">
+                  <div class="main-info-item-ico">
+                     <img src="/src/img/design/ico/promo/promo-devices.svg" alt="img">
+                  </div>
+                  <!-- /.main-info-item-ico -->
+                  <div class="main-info-item-text">
+                     <div class="main-info-item-text-title">
+                        Все платформы
+                     </div>
+                     <!-- /.main-info-item-text-title -->
+                     <div class="main-info-item-text-description">
+                        Играть можно во всех популярных браузерах<br>
+                        и на мобильных платформах.
+                     </div>
+                     <!-- /.main-info-item-text-description -->
+                  </div>
+                  <!-- /.main-info-item-text -->
+               </div>
+               <!-- /.main-info-item -->
+               <div class="main-info-item">
+                  <div class="main-info-item-ico">
+                     <img src="/src/img/design/ico/promo/promo-multilang.svg" alt="img">
+                  </div>
+                  <!-- /.main-info-item-ico -->
+                  <div class="main-info-item-text">
+                     <div class="main-info-item-text-title">
+                        Мультиязычность
+                     </div>
+                     <!-- /.main-info-item-text-title -->
+                     <div class="main-info-item-text-description">
+                        Все игры доступны на русском, английском, испанском,<br>
+                        немецком, французком и итальянском языках.
+                     </div>
+                     <!-- /.main-info-item-text-description -->
+                  </div>
+                  <!-- /.main-info-item-text -->
+               </div>
+               <!-- /.main-info-item -->
+               <div class="main-info-item">
+                  <div class="main-info-item-ico">
+                     <img src="/src/img/design/ico/promo/promo-cateories.svg" alt="img">
+                  </div>
+                  <!-- /.main-info-item-ico -->
+                  <div class="main-info-item-text">
+                     <div class="main-info-item-text-title">
+                        Лушие жанры
+                     </div>
+                     <!-- /.main-info-item-text-title -->
+                     <div class="main-info-item-text-description">
+                        Вы всегда найдёте то, что понравится именно вам.<br>
+                        Пазлы, аркады, спортивные игры и многое другое.
+                     </div>
+                     <!-- /.main-info-item-text-description -->
+                  </div>
+                  <!-- /.main-info-item-text -->
+               </div>
+               <!-- /.main-info-item -->
+            </div>
+            <!-- /.main-info -->
+         </div>
+         <!-- /.row -->
+      </div>
+      <!-- /.container -->
+   </section>
+   <!-- /.main -->
+
+   <section class="catalog">
+      <div class="container">
+         <div class="catalog-filter">
+            <div class="catalog-filter-item active">
+               Все игры
+            </div>
+            <!-- /.catalog-filter-item -->
+            <div class="catalog-filter-item">
+               Популярные
+            </div>
+            <!-- /.catalog-filter-item -->
+            <div class="catalog-filter-item">
+               Новинки
+            </div>
+            <!-- /.catalog-filter-item -->
+            <div class="catalog-filter-item">
+               Скоро выйдут
+            </div>
+            <!-- /.catalog-filter-item -->
+         </div>
+         <!-- /.catalog-filter -->
+         <div class="catalog-wrap">
+            {% for i in range(1, 24) %}
+               <div class="catalog-item">
+                  <div class="catalog-card">
+                     <div class="catalog-card-image">
+                        <img src="/src/img/content/catalog/{{ i }}.png" srcset="/src/img/content/catalog/{{ i }}@2x.png 2x" alt="img">
+                        {% if i == 1 or i == 20 %}
+                        <div class="catalog-card-image-label catalog-card-image-label--soon">
+                           скоро
+                        </div>
+                        <!-- /.catalog-card-image-label -->
+                        {% endif %}
+                        {% if i == 3 or i == 10 or i == 19 %}
+                           <div class="catalog-card-image-label catalog-card-image-label--new">
+                              новинка
+                           </div>
+                           <!-- /.catalog-card-image-label -->
+                        {% endif %}
+                     </div>
+                     <!-- /.catalog-card-image -->
+                     <div class="catalog-card-description"></div>
+                     <!-- /.catalog-card-description -->
+                  </div>
+                  <!-- /.catalog-card -->
+               </div>
+               <!-- /.catalog-item -->
+            {% endfor %}
+         </div>
+         <!-- /.catalog-wrap -->
+         <div class="catalog-loading">
+            <img src="/src/img/design/ico/loading.svg" alt="ico">
+         </div>
+         <!-- /.catalog-loading -->
+      </div>
+      <!-- /.container -->
+   </section>
+   <!-- /.catalog -->
+
 
 {% endblock %}
 
