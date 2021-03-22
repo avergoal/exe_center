@@ -6,3 +6,10 @@ html, body {
   //outline: 1px dashed #000;
 }
 
+input{
+  &:focus::-webkit-input-placeholder {color: transparent}
+  &:focus::-moz-placeholder          {color: transparent}
+  &:focus:-moz-placeholder           {color: transparent}
+  &:focus:-ms-input-placeholder      {color: transparent}
+}
+

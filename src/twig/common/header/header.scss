@@ -12,7 +12,7 @@
     justify-content: space-between;
   }
   &-logo{
-    margin-right: 365px;
+    margin-right: 372px;
   }
   &-menu{
     &-item{
@@ -40,7 +40,7 @@
     position: relative;
     width: 480px;
     margin-top: -8px;
-    left: -8px;
+    left: -2px;
     &-input{
       position: absolute;
       top: 0;
@@ -52,7 +52,7 @@
         height: 48px;
         line-height: 48px;
         border-radius: 56px;
-        padding: 0 25px 0 70px;
+        padding: 0 25px 0 72px;
       }
     }
     &-button{
@@ -72,8 +72,9 @@
     }
   }
   &-lang{
-    margin-top: 5px;
+    margin-top: 8px;
     position: relative;
+    z-index: 10;
     right: -3px;
     &-title{
       position: relative;
@@ -86,10 +87,53 @@
       color: #27262D;
       cursor: pointer;
       user-select: none;
+      //outline: 1px solid #000;
+      width: 70px;
+      display: flex;
+      justify-content: flex-end;
       svg{
         position: relative;
-        top: -1px;
+        top: -4px;
         left: -3px;
+        margin-left: 1px;
+      }
+    }
+    &-list{
+      position: absolute;
+      right: 0;
+      top: 48px;
+      width: 280px;
+      padding: 5px 16px;
+      border-radius: 24px;
+      background: #fff;
+      box-shadow: 0px 24px 71px rgba(12, 47, 74, 0.13), 0px 5.36071px 15.8588px rgba(12, 47, 74, 0.0774939), 0px 1.59602px 4.72157px rgba(12, 47, 74, 0.0525061);
+      &-item{
+        position: relative;
+        padding: 10px 0;
+        font-size: 16px;
+        line-height: 1.5;
+        letter-spacing: 0.001em;
+        font-feature-settings: 'pnum' on, 'lnum' on;
+        color: #27262D;
+        border-bottom: 1px solid #E6EFF9;
+        cursor: pointer;
+        &:last-of-type{
+          border-bottom: transparent;
+        }
+        &:after{
+          content: url("/src/img/design/ico/done.svg");
+          position: absolute;
+          top: 10px;
+          right: 0;
+          display: none;
+        }
+        &.active{
+          font-weight: 700;
+          cursor: default;
+          &:after{
+            display: block;
+          }
+        }
       }
     }
   }
