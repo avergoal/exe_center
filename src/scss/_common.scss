@@ -1,9 +1,9 @@
 .main{
-  margin-bottom: 88px;
+  margin-bottom: 80px;
   padding-top: 160px;
   &-entry{
     @include make-col-ready();
-    @include make-col(7);
+    @include make-col(6);
     &-title{
       font-weight: 900;
       font-size: 72px;
@@ -11,7 +11,7 @@
       letter-spacing: 0.005em;
       font-feature-settings: 'pnum' on, 'lnum' on;
       color: #27262D;
-      margin-bottom: 32px;
+      margin-bottom: 35px;
     }
     &-description{
       font-size: 18px;
@@ -23,7 +23,8 @@
   }
   &-info{
     @include make-col-ready();
-    @include make-col(5);
+    @include make-col(6);
+    padding-left: 110px;
     &-item{
       display: flex;
       margin-bottom: 32px;
@@ -42,6 +43,7 @@
           letter-spacing: 0.005em;
           font-feature-settings: 'pnum' on, 'lnum' on;
           color: #27262D;
+          margin-bottom: 4px;
         }
         &-description{
           font-size: 16px;
