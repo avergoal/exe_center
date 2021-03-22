@@ -73,9 +73,34 @@
       color: #556980;
       padding: 0 20px;
       cursor: pointer;
+      margin-right: 8px;
+      &:last-of-type{
+        margin-right: 0;
+      }
       &.active{
         cursor: default;
         box-shadow: 0px 24px 71px rgba(12, 47, 74, 0.13), 0px 5.36071px 15.8588px rgba(12, 47, 74, 0.0774939), 0px 1.59602px 4.72157px rgba(12, 47, 74, 0.0525061);
+      }
+    }
+    &-item-list{
+      position: relative;
+      margin-left: 18px;
+      &:before{
+        content: '';
+        width: 1px;
+        height: 48px;
+        background: #9EAFC3;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+      &-title{
+        svg{
+          position: relative;
+          top: -2px;
+          left: 5px;
+          margin-right: 17px;
+        }
       }
     }
   }
