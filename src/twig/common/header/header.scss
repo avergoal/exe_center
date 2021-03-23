@@ -29,6 +29,9 @@
     @include media-breakpoint-down(xl) {
       margin-top: -2px;
     }
+    @include media-breakpoint-down(lg) {
+      display: none;
+    }
     &-item{
       display: inline-flex;
       font-weight: 800;

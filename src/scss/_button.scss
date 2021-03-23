@@ -10,10 +10,29 @@
   text-transform: uppercase;
   font-feature-settings: 'pnum' on, 'lnum' on;
   color: #FFFFFF;
+  &--play{
+    svg{
+      position: relative;
+      top: 8px;
+      margin-right: 7px;
+      margin-left: -9px;
+    }
+  }
+  &--small{
+    height: 40px;
+    font-size: 14px;
+  }
+  &:hover{
+    text-decoration: none;
+    color: #fff;
+  }
 }
 
 a.btn{
   display: inline-flex;
   line-height: 48px;
   text-align: center;
+  &--small{
+    line-height: 40px;
+  }
 }
