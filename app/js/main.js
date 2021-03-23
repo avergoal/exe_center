@@ -1,1 +1,1 @@
-function res(){var n=$(window).width()+"x"+$(window).height();$(".resolution-marker").text(n)}$(document).ready(function(){res()}),$(window).on("resize",function(){res()});
+function res(){var e=$(window).width()+"x"+$(window).height();$(".resolution-marker").text(e)}$("input[type='checkbox']").ionCheckRadio(),$(document).ready(function(){res()}),$(window).on("resize",function(){res()});

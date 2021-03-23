@@ -1,0 +1,85 @@
+.icr-label {
+  padding-right: 2px;
+  margin: 0 5px 5px 0;
+  user-select: none;
+}
+
+.icr-item {
+  width: 18px; height: 18px;
+  border: 1px solid #755EC6;
+  cursor: pointer;
+}
+
+
+.icr-label.focused .icr-item {
+  //box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
+}
+.lt-ie9 .icr-label.focused .icr-item {
+  border-color: #755EC6;
+}
+
+.icr-item.type_checkbox {
+  -moz-border-radius: 2px;
+  border-radius: 2px;
+}
+
+//.icr-label.checked .type_checkbox:after {
+//  position: absolute;
+//  display: block;
+//  content: "";
+//  top: 50%; left: 50%;
+//  width: 4px; height: 12px;
+//  margin: -6px 0 0 -2px;
+//  background: #999;
+//
+//  transform-origin: 50% 50%;
+//  transform: rotate(45deg);
+//}
+
+.icr-label.checked .type_checkbox:before {
+  position: absolute;
+  display: block;
+  content: "";
+  width: 18px;
+  height: 18px;
+  top: -1px;
+  left: -1px;
+  //top: 50%; left: 50%;
+  //width: 12px; height: 4px;
+  //margin: -2px 0 0 -6px;
+  //background: #999;
+  //
+  //transform-origin: 50% 50%;
+  //transform: rotate(45deg);
+  background: url("/src/img/design/ico/check.svg") top center no-repeat;
+  //border: 1px solid #000;
+  border-radius: 2px;
+}
+
+
+.icr-label:hover .icr-item, .icr-label.checked .icr-item {
+  border-color: #755EC6;
+}
+
+.icr-label.checked:hover .icr-item:after, .icr-label.checked:hover .icr-item:before {
+  //background: #755EC6;
+}
+
+.icr-label.disabled.checked:hover .icr-item:after, .icr-label.disabled.checked:hover .icr-item:before {
+  //background: #755EC6;
+}
+
+.icr-text{
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.001em;
+  font-feature-settings: 'pnum' on, 'lnum' on;
+  color: #556980;
+  padding-left: 10px;
+  a{
+    color: #755EC6;
+    &:hover{
+      text-decoration: underline;
+    }
+  }
+}

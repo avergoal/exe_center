@@ -1,4 +1,8 @@
-﻿// ============== Debug ===============
+﻿$("input[type='checkbox']").ionCheckRadio();
+
+
+
+// ============== Debug ===============
 function res() {
     var winW = $(window).width();
     var winH = $(window).height();
