@@ -1,0 +1,19 @@
+.btn{
+  height: 48px;
+  padding: 0 20px;
+  background: #755EC6;
+  border-radius: 24px;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-feature-settings: 'pnum' on, 'lnum' on;
+  color: #FFFFFF;
+}
+
+a.btn{
+  display: inline-flex;
+  line-height: 48px;
+  text-align: center;
+}

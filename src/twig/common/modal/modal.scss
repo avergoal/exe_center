@@ -6,6 +6,7 @@
   background: #FFFFFF;
   box-shadow: 0px 149px 143px rgba(12, 47, 74, 0.12), 0px 33.2811px 31.9409px rgba(12, 47, 74, 0.0715329), 0px 9.90865px 9.50965px rgba(12, 47, 74, 0.0484671);
   border-radius: 32px;
+  position: relative;
   &-title{
     font-weight: 900;
     font-size: 52px;
@@ -35,7 +36,6 @@
   ol{
     margin: 0;
     padding: 0 0 0 20px;
-    //list-style-position: inside;
     li{
       font-size: 18px;
       line-height: 1.44;
@@ -49,7 +49,6 @@
     }
   }
   &-about{
-    display: flex;
     &-text{
       max-width: 705px;
     }
@@ -57,6 +56,36 @@
       position: absolute;
       bottom: 0;
       right: 0;
+    }
+  }
+  &-support{
+    &-form{
+      &-col{
+        @include make-col-ready();
+        @include make-col(6);
+      }
+      input, textarea{
+        width: 100%;
+        background: #FFFFFF;
+        border: 1px solid #556980;
+        box-sizing: border-box;
+        border-radius: 12px;
+        margin-bottom: 32px;
+        font-size: 16px;
+        letter-spacing: 0.001em;
+        font-feature-settings: 'pnum' on, 'lnum' on;
+        color: #27262D;
+      }
+      input{
+        height: 56px;
+        line-height: 54px;
+        padding: 0 15px;
+      }
+      textarea{
+        height: 232px;
+        resize: none;
+        padding: 10px 15px;
+      }
     }
   }
 }
