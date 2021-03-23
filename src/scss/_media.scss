@@ -1,4 +1,6 @@
 // ========= Grid ==========
+// < 1800
+@include media-breakpoint-down(xl) {}
 // < 1200
 @include media-breakpoint-down(lg) {}
 // < 992

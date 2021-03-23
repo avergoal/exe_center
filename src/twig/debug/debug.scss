@@ -13,10 +13,19 @@
   display: none;
   pointer-events: none;
   border-radius: 50%;
-  @include media-breakpoint-down(lg) {
+  @include media-breakpoint-down(xl) {
     display: block;
   }
   &__item{
+    &--xl{
+      display: none;
+      @include media-breakpoint-down(xl) {
+        display: block;
+      }
+      @include media-breakpoint-down(lg) {
+        display: none;
+      }
+    }
     &--lg{
       display: none;
       @include media-breakpoint-down(lg) {
@@ -67,8 +76,8 @@
   z-index: 500;
   pointer-events: none;
   border-radius: 15px;
-  display: none;
-  @include media-breakpoint-down(lg) {
-    display: block;
-  }
+  //display: none;
+  //@include media-breakpoint-down(lg) {
+  //  display: block;
+  //}
 }

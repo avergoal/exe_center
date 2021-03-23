@@ -7,14 +7,28 @@
   left: 0;
   background: #fff;
   z-index: 10;
+  @include media-breakpoint-down(xl) {
+    padding: 22px 0;
+  }
   &-wrap{
     display: flex;
     justify-content: space-between;
   }
   &-logo{
     margin-right: 372px;
+    @include media-breakpoint-down(xl) {
+      margin-right: 135px;
+    }
+    img{
+      @include media-breakpoint-down(xl) {
+        width: 189px;
+      }
+    }
   }
   &-menu{
+    @include media-breakpoint-down(xl) {
+      margin-top: -2px;
+    }
     &-item{
       display: inline-flex;
       font-weight: 800;
@@ -41,6 +55,12 @@
     width: 480px;
     margin-top: -8px;
     left: -2px;
+    @include media-breakpoint-down(xl) {
+      //width: 520px;
+      margin-top: -6px;
+      //left: -12px;
+      left: 0;
+    }
     &-input{
       position: absolute;
       top: 0;
@@ -49,22 +69,38 @@
       input{
         width: 100%;
         background: #E6EFF9;
+        border: 1px solid #E6EFF9;
         height: 48px;
-        line-height: 48px;
+        line-height: 46px;
         border-radius: 56px;
         padding: 0 25px 0 72px;
+        @include media-breakpoint-down(xl) {
+          height: 40px;
+          line-height: 38px;
+          font-size: 14px;
+          @include media-breakpoint-down(xl) {
+            padding-left: 55px;
+          }
+        }
       }
     }
     &-button{
       position: absolute;
       top: 0;
       left: 13px;
+      @include media-breakpoint-down(xl) {
+        left: 8px;
+      }
       button{
         width: 48px;
         height: 48px;
         border-radius: 50%;
         background: url("/src/img/design/ico/search.svg") center no-repeat;
         transition: .3s;
+        @include media-breakpoint-down(xl) {
+          width: 40px;
+          height: 40px;
+        }
         &:hover{
           opacity: .7;
         }
@@ -99,6 +135,7 @@
       }
     }
     &-list{
+      display: none; // удалить
       position: absolute;
       right: 0;
       top: 48px;

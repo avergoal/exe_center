@@ -12,6 +12,10 @@
       font-feature-settings: 'pnum' on, 'lnum' on;
       color: #27262D;
       margin-bottom: 35px;
+      @include media-breakpoint-down(xl) {
+        font-size: 52px;
+        line-height: 1.08;
+      }
     }
     &-description{
       font-size: 18px;
@@ -114,6 +118,9 @@
     width: 16.66666666%;
     padding: 0 12px;
     margin-bottom: 24px;
+    @include media-breakpoint-down(xl) {
+      width: 20%;
+    }
   }
   &-card{
     &-image{
