@@ -3,7 +3,7 @@ html, body {
 }
 
 .container{
-  outline: 1px dashed #000;
+  //outline: 1px dashed #000;
 }
 
 input{
@@ -11,5 +11,29 @@ input{
   &:focus::-moz-placeholder          {color: transparent}
   &:focus:-moz-placeholder           {color: transparent}
   &:focus:-ms-input-placeholder      {color: transparent}
+}
+
+.fancybox-is-open .fancybox-bg{
+  opacity: 1;
+}
+
+.fancybox-bg{
+  background: rgba(39, 38, 45, 0.72);
+}
+
+.fancybox-close-small{
+  width: 80px;
+  height: 56px;
+  background: #E6EFF9;
+  border-radius: 0px 32px;
+}
+
+.fancybox-button.fancybox-close-small{
+  opacity: 1;
+  svg{
+    path{
+      fill: #556980;
+    }
+  }
 }
 
