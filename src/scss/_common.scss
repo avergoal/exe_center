@@ -311,13 +311,18 @@
         margin-bottom: 8px;
       }
       &-category{
-        font-weight: 500;
-        font-size: 14px;
-        line-height: 1.43;
-        letter-spacing: 0.0015em;
-        font-feature-settings: 'pnum' on, 'lnum' on;
-        color: #556980;
         margin-bottom: 16px;
+        a{
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 1.43;
+          letter-spacing: 0.0015em;
+          font-feature-settings: 'pnum' on, 'lnum' on;
+          color: #556980;
+          &:hover{
+            text-decoration: underline;
+          }
+        }
       }
       &-footer{
         display: flex;

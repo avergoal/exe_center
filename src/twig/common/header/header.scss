@@ -4,7 +4,8 @@
   position: fixed;
   top: 0;
   left: 0;
-  right: 0;
+  width: 100%;
+  //right: 0;
   background: #fff;
   z-index: 10;
   @include media-breakpoint-down(xl) {
@@ -150,6 +151,9 @@
       border-radius: 24px;
       background: #fff;
       box-shadow: 0px 24px 71px rgba(12, 47, 74, 0.13), 0px 5.36071px 15.8588px rgba(12, 47, 74, 0.0774939), 0px 1.59602px 4.72157px rgba(12, 47, 74, 0.0525061);
+      &.active{
+        display: block;
+      }
       &-item{
         position: relative;
         padding: 10px 0;

@@ -28,13 +28,26 @@ input{
   height: 56px;
   background: #E6EFF9;
   border-radius: 0px 32px;
+  transition: .3s;
+  &:hover{
+    background: #755EC6;
+  }
 }
 
 .fancybox-button.fancybox-close-small{
   opacity: 1;
   svg{
     path{
+      transition: .3s;
       fill: #556980;
+    }
+  }
+  &:hover{
+    background: #755EC6;
+    svg{
+      path{
+        fill: #fff;
+      }
     }
   }
 }
@@ -76,12 +89,34 @@ input{
     width: 40px;
     height: 40px;
     background: #755EC6;
+    border: 1px solid #755EC6;
     border-radius: 50%;
     transition: .3s;
     text-align: center;
-    line-height: 38px;
+    line-height: 37px;
+    svg{
+      path{
+        transition: .3s;
+      }
+    }
+    &:hover{
+      background: #fff;
+      svg{
+        path{
+          fill: #755EC6;
+        }
+      }
+    }
     &.disabled{
       opacity: .5;
+      &:hover{
+        background: #755EC6;
+        svg{
+          path{
+            fill: #fff;
+          }
+        }
+      }
     }
   }
 
@@ -93,5 +128,21 @@ input{
 
 .test{
   width: 500px;
+}
+
+//.header{
+//  outline: 1px solid #000;
+//  .container{
+//    outline: 1px solid red;
+//  }
+//}
+
+.compensate-for-scrollbar{
+  .header{
+    .container{
+      position: relative;
+      left: -8.5px;
+    }
+  }
 }
 

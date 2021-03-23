@@ -2,6 +2,7 @@
   height: 48px;
   padding: 0 20px;
   background: #755EC6;
+  border: 1px solid #755EC6;
   border-radius: 24px;
   font-weight: 800;
   font-size: 14px;
@@ -10,12 +11,16 @@
   text-transform: uppercase;
   font-feature-settings: 'pnum' on, 'lnum' on;
   color: #FFFFFF;
+  transition: .3s;
   &--play{
     svg{
       position: relative;
       top: 8px;
       margin-right: 7px;
       margin-left: -9px;
+      path{
+        transition: .3s;
+      }
     }
   }
   &--small{
@@ -23,16 +28,22 @@
     font-size: 14px;
   }
   &:hover{
+    background: #fff;
     text-decoration: none;
-    color: #fff;
+    color: #755EC6;
+    svg{
+      path{
+        fill: #755EC6;
+      }
+    }
   }
 }
 
 a.btn{
   display: inline-flex;
-  line-height: 48px;
+  line-height: 46px;
   text-align: center;
   &--small{
-    line-height: 40px;
+    line-height: 38px;
   }
 }

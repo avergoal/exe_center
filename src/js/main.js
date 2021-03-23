@@ -23,6 +23,20 @@ $(document).ready(function(){
     });
 });
 
+$(document).ready(function () {
+    $('.header-lang-title').on('click', function () {
+        $('.header-lang-list').addClass('active');
+    })
+    $('.header-lang-list-item').on('click', function () {
+        var lang = $(this).data('lang');
+        $('.header-lang-title span').text(lang);
+        $('.header-lang input').val(lang);
+        $('.header-lang-list').removeClass('active');
+        $('.header-lang-list-item').removeClass('active');
+        $(this).addClass('active');
+    })
+});
+
 
 // ============== Debug ===============
 function res() {
