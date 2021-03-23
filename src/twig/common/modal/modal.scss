@@ -92,4 +92,55 @@
       &-privacy{}
     }
   }
+  &-game{
+    &-header{
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 40px;
+      &-info{
+        display: flex;
+        &-image{
+          margin-right: 32px;
+        }
+        &-text{
+          padding-top: 22px;
+          &-title{
+            font-weight: 900;
+            font-size: 32px;
+            line-height: 1.5;
+            font-feature-settings: 'pnum' on, 'lnum' on;
+            color: #27262D;
+          }
+          &-category{
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 1.44;
+            letter-spacing: 0.001em;
+            font-feature-settings: 'pnum' on, 'lnum' on;
+            color: #556980;
+          }
+        }
+      }
+      &-action{
+        padding-right: 56px;
+        padding-top: 40px;
+        &-play{}
+        &-social{}
+      }
+    }
+    &-screen{
+      border-top: 1px solid #9EAFC3;
+      padding-top: 40px;
+      &-title{
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 1.33;
+        letter-spacing: 0.0025em;
+        font-feature-settings: 'pnum' on, 'lnum' on;
+        color: #27262D;
+        margin-bottom: 16px;
+      }
+      &-slider{}
+    }
+  }
 }

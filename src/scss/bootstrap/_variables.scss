@@ -197,8 +197,9 @@ $grid-breakpoints: (
   sm: 576px,
   md: 768px,
   lg: 992px,
-  xl: 1200px,
-  xxl: 1920px,
+  //lg: 1300px,
+  xl: 1400px,
+  xxl: 1920px
 ) !default;
 
 @include _assert-ascending($grid-breakpoints, "$grid-breakpoints");
@@ -211,10 +212,10 @@ $grid-breakpoints: (
 
 $container-max-widths: (
   sm: 540px,
-  md: 720px,
+  md: 728px,
   lg: 960px,
   xl: 1350px,
-  xxl: 1728px,
+  xxl: 1728px
 ) !default;
 
 @include _assert-ascending($container-max-widths, "$container-max-widths");

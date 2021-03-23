@@ -32,6 +32,9 @@
         line-height: 1.08;
         margin-bottom: 25px;
       }
+      @include media-breakpoint-down(sm) {
+        font-size: 24px;
+      }
       br{
         @include media-breakpoint-down(lg) {
           display: none;
@@ -49,6 +52,9 @@
       color: #27262D;
       @include media-breakpoint-down(xl) {
         font-size: 16px;
+      }
+      @include media-breakpoint-down(sm) {
+        font-size: 14px;
       }
       br{
         @include media-breakpoint-down(lg) {
@@ -71,6 +77,20 @@
       @include make-col(12);
       padding-left: 12px;
     }
+    &--desktop{
+      @include media-breakpoint-down(sm) {
+        display: none;
+      }
+    }
+    &--mobile{
+      display: none;
+      @include media-breakpoint-down(sm) {
+        display: block;
+      }
+    }
+    &-slider{
+
+    }
     &-item{
       @include make-col-ready();
       @include make-col(12);
@@ -81,8 +101,12 @@
       }
       @include media-breakpoint-down(md) {
         @include make-col(4);
-        //flex-wrap: wrap;
         flex-direction: column;
+      }
+      @include media-breakpoint-down(sm) {
+        @include make-col(12);
+        padding-left: 0;
+        padding-right: 30px;
       }
       &-ico{
         min-width: 72px;
@@ -214,11 +238,22 @@
     @include media-breakpoint-down(md) {
       width: 33.3333333%;
     }
+    @include media-breakpoint-down(sm) {
+      width: 50%;
+    }
   }
   &-card{
     position: relative;
     background: #fff;
     border-radius: 32px;
+    @include media-breakpoint-down(lg) {
+      background: #FFFFFF;
+      box-shadow: 0px 42px 63px rgba(12, 47, 74, 0.0484671), 0px 9.38125px 14.0719px rgba(12, 47, 74, 0.0715329), 0px 2.79304px 4.18956px rgba(12, 47, 74, 0.12);
+      //border-radius: px;
+    }
+    @include media-breakpoint-down(sm) {
+      border-radius: 16px;
+    }
     &-image{
       position: relative;
       z-index: 2;
@@ -261,6 +296,11 @@
       pointer-events: none;
       border-radius: 0 0 32px 32px;
       z-index: 1;
+      @include media-breakpoint-down(lg) {
+        position: static;
+        opacity: 1;
+        pointer-events: auto;
+      }
       &-title{
         font-weight: 900;
         font-size: 24px;
@@ -315,13 +355,15 @@
       }
     }
     &:hover{
-      box-shadow: 0px 67px 67px rgba(12, 47, 74, 0.13), 0px 14.9653px 14.9653px rgba(12, 47, 74, 0.0774939), 0px 4.45557px 4.45557px rgba(12, 47, 74, 0.0525061);
-      border-radius: 32px 32px 0 0;
-      .catalog-card-description{
-        z-index: 9;
-        opacity: 1;
-        pointer-events: auto;
+      @include media-breakpoint-up(lg) {
         box-shadow: 0px 67px 67px rgba(12, 47, 74, 0.13), 0px 14.9653px 14.9653px rgba(12, 47, 74, 0.0774939), 0px 4.45557px 4.45557px rgba(12, 47, 74, 0.0525061);
+        border-radius: 32px 32px 0 0;
+        .catalog-card-description{
+          z-index: 9;
+          opacity: 1;
+          pointer-events: auto;
+          box-shadow: 0px 67px 67px rgba(12, 47, 74, 0.13), 0px 14.9653px 14.9653px rgba(12, 47, 74, 0.0774939), 0px 4.45557px 4.45557px rgba(12, 47, 74, 0.0525061);
+        }
       }
     }
   }

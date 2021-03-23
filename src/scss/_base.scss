@@ -6,6 +6,8 @@ html, body {
   //outline: 1px dashed #000;
 }
 
+.row{}
+
 input{
   &:focus::-webkit-input-placeholder {color: transparent}
   &:focus::-moz-placeholder          {color: transparent}
@@ -35,5 +37,61 @@ input{
       fill: #556980;
     }
   }
+}
+
+
+.modal-game-screen-slider{
+  .owl-carousel .owl-item img {
+    display: inline-block;
+    width: auto;
+  }
+}
+
+
+.owl-dots{
+  display: flex;
+  padding-top: 20px;
+  button.owl-dot{
+    width: 8px;
+    height: 8px;
+    background: #9EAFC3;
+    border-radius: 50%;
+    outline: none;
+    margin-right: 4px;
+    &:last-of-type{
+      margin-right: 0;
+    }
+    &.active{
+      background: #755EC6;
+    }
+  }
+}
+
+.owl-nav{
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 24px;
+  .owl-prev,
+  .owl-next{
+    width: 40px;
+    height: 40px;
+    background: #755EC6;
+    border-radius: 50%;
+    transition: .3s;
+    text-align: center;
+    line-height: 38px;
+    &.disabled{
+      opacity: .5;
+    }
+  }
+
+  .owl-prev{
+    margin-right: 16px;
+  }
+  .owl-next{}
+}
+
+.test{
+  width: 500px;
 }
 
