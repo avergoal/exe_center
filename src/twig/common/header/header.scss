@@ -204,3 +204,43 @@
     }
   }
 }
+
+.mobile-menu{
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  padding: 8px 0;
+  border-top: 1px solid #E6EFF9;
+  display: none;
+  @include media-breakpoint-down(md) {
+    display: block;
+  }
+  &-item{
+    @include make-col-ready();
+    @include make-col(4);
+    text-align: center;
+    svg{
+      margin-bottom: 4px;
+    }
+    span{
+      display: block;
+      font-weight: 700;
+      font-size: 10px;
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      font-feature-settings: 'pnum' on, 'lnum' on;
+      color: #27262D;
+    }
+    &.active{
+      svg{
+        path{
+          fill: #755EC6;
+        }
+      }
+      span{
+        color: #755EC6;
+      }
+    }
+  }
+}
