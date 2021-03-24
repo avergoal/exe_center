@@ -4,6 +4,9 @@ html, body {
 
 .container{
   //outline: 1px dashed #000;
+  @include media-breakpoint-down(sm) {
+    padding: 0 15px;
+  }
 }
 
 .row{}
@@ -53,12 +56,12 @@ input{
 }
 
 
-.modal-game-screen-slider{
+//.modal-game-screen-slider{
   .owl-carousel .owl-item img {
     display: inline-block;
     width: auto;
   }
-}
+//}
 
 
 .owl-dots{
