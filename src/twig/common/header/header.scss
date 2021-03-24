@@ -15,6 +15,11 @@
     height: 56px;
     padding: 14px 0;
   }
+  &.add-shadow{
+    @include media-breakpoint-down(sm) {
+      box-shadow: 0px 42px 63px rgba(12, 47, 74, 0.0484671), 0px 9.38125px 14.0719px rgba(12, 47, 74, 0.0715329), 0px 2.79304px 4.18956px rgba(12, 47, 74, 0.12);
+    }
+  }
   &-wrap{
     display: flex;
     justify-content: space-between;

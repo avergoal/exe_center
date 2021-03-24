@@ -56,6 +56,16 @@ $(document).ready(function(){
     });
 });
 
+$(window).scroll(function() {
+    var paGe = $(window).scrollTop();
+    if(paGe>0){
+        $('.header').addClass('add-shadow');
+    } else {
+        $('.header').removeClass('add-shadow');
+    }
+});
+
+
 $(document).ready(function () {
     $('.header-lang-title').on('click', function () {
         $('.header-lang-list').addClass('active');
