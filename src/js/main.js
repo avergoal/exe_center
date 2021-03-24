@@ -35,8 +35,24 @@ $(document).ready(function(){
         '</svg>\n'],
         dots: false,
         navElement: 'div',
-        margin: 24
-        // loop: true
+        margin: 24,
+        responsive : {
+            0 : {
+                margin: 8
+            },
+            576 : {
+                margin: 8,
+            },
+            768 : {
+                margin: 16,
+            },
+            992 : {
+                margin: 24,
+            },
+            1170 : {
+                margin: 24,
+            },
+        }
     });
 });
 

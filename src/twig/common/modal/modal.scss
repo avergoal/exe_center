@@ -7,6 +7,9 @@
   box-shadow: 0px 149px 143px rgba(12, 47, 74, 0.12), 0px 33.2811px 31.9409px rgba(12, 47, 74, 0.0715329), 0px 9.90865px 9.50965px rgba(12, 47, 74, 0.0484671);
   border-radius: 32px;
   position: relative;
+  @include media-breakpoint-down(xs) {
+    padding: 40px 16px;
+  }
   &-title{
     font-weight: 900;
     font-size: 52px;
@@ -15,6 +18,12 @@
     font-feature-settings: 'pnum' on, 'lnum' on;
     color: #27262D;
     margin-bottom: 24px;
+    @include media-breakpoint-down(md) {
+      font-size: 32px;
+    }
+    @include media-breakpoint-down(sm) {
+      font-size: 20px;
+    }
   }
   h3{
     font-weight: 700;
@@ -24,6 +33,12 @@
     font-feature-settings: 'pnum' on, 'lnum' on;
     color: #27262D;
     margin-bottom: 30px;
+    @include media-breakpoint-down(lg) {
+      font-size: 16px;
+    }
+    @include media-breakpoint-down(sm) {
+      font-size: 14px;
+    }
   }
   p{
     font-size: 18px;
@@ -32,6 +47,17 @@
     font-feature-settings: 'pnum' on, 'lnum' on;
     color: #27262D;
     margin-bottom: 30px;
+    @include media-breakpoint-down(lg) {
+      font-size: 16px;
+    }
+    @include media-breakpoint-down(sm) {
+      font-size: 14px;
+    }
+    br{
+      @include media-breakpoint-down(sm) {
+        display: none;
+      }
+    }
   }
   ol{
     margin: 0;
@@ -43,6 +69,12 @@
       font-feature-settings: 'pnum' on, 'lnum' on;
       color: #27262D;
       margin-bottom: 15px;
+      @include media-breakpoint-down(lg) {
+        font-size: 16px;
+      }
+      @include media-breakpoint-down(sm) {
+        font-size: 14px;
+      }
       &:last-of-type{
         margin-bottom: 0;
       }
@@ -51,11 +83,20 @@
   &-about{
     &-text{
       max-width: 705px;
+      @include media-breakpoint-down(md) {
+        padding: 0 40px;
+      }
+      @include media-breakpoint-down(sm) {
+        padding: 0;
+      }
     }
     &-image{
       position: absolute;
       bottom: 0;
       right: 0;
+      @include media-breakpoint-down(md) {
+        display: none;
+      }
     }
   }
   &-support{
@@ -63,6 +104,9 @@
       &-col{
         @include make-col-ready();
         @include make-col(6);
+        @include media-breakpoint-down(md) {
+          @include make-col(12);
+        }
       }
       input, textarea{
         width: 100%;
@@ -97,19 +141,43 @@
       display: flex;
       justify-content: space-between;
       padding-bottom: 40px;
+      @include media-breakpoint-down(sm) {
+        padding-bottom: 16px;
+      }
       &-info{
         display: flex;
         &-image{
           margin-right: 32px;
+          @include media-breakpoint-down(sm) {
+            margin-right: 16px;
+          }
+          img{
+            @include media-breakpoint-down(sm) {
+              width: 72px;
+              height: 72px;
+            }
+          }
         }
         &-text{
           padding-top: 22px;
+          @include media-breakpoint-down(md) {
+            padding-top: 30px;
+          }
+          @include media-breakpoint-down(sm) {
+            padding-top: 12px;
+          }
           &-title{
             font-weight: 900;
             font-size: 32px;
             line-height: 1.5;
             font-feature-settings: 'pnum' on, 'lnum' on;
             color: #27262D;
+            @include media-breakpoint-down(md) {
+              font-size: 24px;
+            }
+            @include media-breakpoint-down(sm) {
+              font-size: 16px;
+            }
           }
           &-category{
             a{
@@ -119,6 +187,12 @@
               letter-spacing: 0.001em;
               font-feature-settings: 'pnum' on, 'lnum' on;
               color: #556980;
+              @include media-breakpoint-down(md) {
+                font-size: 16px;
+              }
+              @include media-breakpoint-down(sm) {
+                font-size: 14px;
+              }
               &:hover{
                 text-decoration: underline;
               }
@@ -129,6 +203,9 @@
       &-action{
         padding-right: 56px;
         padding-top: 40px;
+        @include media-breakpoint-down(sm) {
+          display: none;
+        }
         &-play{}
         &-social{}
       }
@@ -136,6 +213,9 @@
     &-screen{
       border-top: 1px solid #9EAFC3;
       padding-top: 40px;
+      @include media-breakpoint-down(sm) {
+        padding-top: 16px;
+      }
       &-title{
         font-weight: 900;
         font-size: 24px;
@@ -144,8 +224,25 @@
         font-feature-settings: 'pnum' on, 'lnum' on;
         color: #27262D;
         margin-bottom: 16px;
+        @include media-breakpoint-down(md) {
+          font-size: 20px;
+        }
+        @include media-breakpoint-down(sm) {
+          font-size: 14px;
+          margin-bottom: 8px;
+        }
       }
-      &-slider{}
+      &-slider{
+        .owl-nav{
+          @include media-breakpoint-down(sm) {
+            display: none;
+          }
+        }
+      }
+      .owl-carousel .owl-item img{
+        display: block;
+        width: 100%;
+      }
     }
   }
 }

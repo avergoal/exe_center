@@ -32,6 +32,15 @@ input{
   background: #E6EFF9;
   border-radius: 0px 32px;
   transition: .3s;
+  @include media-breakpoint-down(md) {
+    width: 56px;
+    height: 40px;
+  }
+  @include media-breakpoint-down(sm) {
+    width: 44px;
+    height: 32px;
+    border-radius: 0 24px;
+  }
   &:hover{
     background: #755EC6;
   }
