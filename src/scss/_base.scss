@@ -67,6 +67,9 @@ input{
 .owl-dots{
   display: flex;
   padding-top: 20px;
+  @include media-breakpoint-down(sm) {
+    padding-top: 17px;
+  }
   button.owl-dot{
     width: 8px;
     height: 8px;
