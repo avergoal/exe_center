@@ -206,14 +206,16 @@
 }
 
 .mobile-menu{
+  background: #fff;
   position: fixed;
   width: 100%;
   bottom: 0;
   left: 0;
   padding: 8px 0;
   border-top: 1px solid #E6EFF9;
+  z-index: 9;
   display: none;
-  @include media-breakpoint-down(md) {
+  @include media-breakpoint-down(lg) {
     display: block;
   }
   &-item{
