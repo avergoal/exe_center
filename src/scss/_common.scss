@@ -351,6 +351,9 @@
     &-image{
       position: relative;
       z-index: 2;
+      a{
+        display: block;
+      }
       img{
         border-radius: 32px;
         @include media-breakpoint-down(xl) {

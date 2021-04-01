@@ -204,7 +204,9 @@
                <div class="catalog-item">
                   <div class="catalog-card">
                      <div class="catalog-card-image">
-                        <img src="/src/img/content/catalog/{{ i }}.png" srcset="/src/img/content/catalog/{{ i }}@2x.png 2x" alt="img">
+                        <a href="#modal-game-{{ i }}" data-fancybox data-touch='false'>
+                           <img src="/src/img/content/catalog/{{ i }}.png" srcset="/src/img/content/catalog/{{ i }}@2x.png 2x" alt="img">
+                        </a>
                         {% if i == 1 or i == 20 %}
                         <div class="catalog-card-image-label catalog-card-image-label--soon">
                            скоро
