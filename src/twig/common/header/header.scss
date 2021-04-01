@@ -494,6 +494,16 @@
     margin-bottom: 40px;
   }
   &-content{
+    @include media-breakpoint-down(md) {
+      overflow-y: auto;
+      overflow-x: hidden;
+      max-height: calc(100vh - 150px);
+      padding-bottom: 30px;
+      //border: 1px solid #000;
+    }
+    .row{
+
+    }
     &-col{
       @include make-col-ready();
       @include make-col(6);
