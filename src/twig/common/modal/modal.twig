@@ -197,20 +197,23 @@
                 Скриншоты
             </div>
             <!-- /.modal-game-screen-title -->
-            <div class="{% if i is odd %} modal-game-screen-slider  {% endif %} {% if i is even %} modal-game-screen-slider-2 {% endif %} owl-carousel">
-                {% for k in range(1, 10) %}
-                    <div class="modal-game-screen-slider-item">
-                        {% if i is odd %}
-                            <img src="/src/img/content/screenshots/1.png" srcset="/src/img/content/screenshots/1@2x.png 2x" alt="img">
-                        {% endif %}
-                        {% if i is even %}
-                            <img src="/src/img/content/screenshots-vertical/1.png" srcset="/src/img/content/screenshots-vertical/1@2x.png 2x" alt="img">
-                        {% endif %}
-                    </div>
-                    <!-- /.modal-game-screen-slider-item -->
-                {% endfor %}
+            <div class="modal-game-screen-slider-wrap">
+                <div class="{% if i is odd %} modal-game-screen-slider  {% endif %} {% if i is even %} modal-game-screen-slider-2 {% endif %} owl-carousel">
+                    {% for k in range(1, 10) %}
+                        <div class="modal-game-screen-slider-item">
+                            {% if i is odd %}
+                                <img src="/src/img/content/screenshots/1.png" srcset="/src/img/content/screenshots/1@2x.png 2x" alt="img">
+                            {% endif %}
+                            {% if i is even %}
+                                <img src="/src/img/content/screenshots-vertical/1.png" srcset="/src/img/content/screenshots-vertical/1@2x.png 2x" alt="img">
+                            {% endif %}
+                        </div>
+                        <!-- /.modal-game-screen-slider-item -->
+                    {% endfor %}
+                </div>
+                <!-- /.modal-game-screen-slider -->
             </div>
-            <!-- /.modal-game-screen-slider -->
+            <!-- /.modal-game-screen-slider-wrap -->
         </div>
         <!-- /.modal-game-screen -->
         <div class="modal-game-footer">

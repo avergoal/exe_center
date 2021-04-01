@@ -364,11 +364,13 @@
     &-screen{
       border-top: 1px solid #9EAFC3;
       padding-top: 40px;
-      width: 120%;
       position: relative;
       z-index: 1;
       @include media-breakpoint-down(sm) {
         padding-top: 16px;
+      }
+      &-slider-wrap{
+        width: 120%;
       }
       &-title{
         font-weight: 900;
