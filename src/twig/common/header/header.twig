@@ -21,7 +21,7 @@
                     </div>
                     <!-- /.header-search-input -->
                     <div class="header-search-button">
-                        <button>
+                        <button type="submit">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M21.68 20.1L17.54 16C18.8287 14.3317 19.4654 12.2511 19.331 10.1473C19.1967 8.04354 18.3004 6.0608 16.81 4.57001C15.8011 3.55861 14.5582 2.81185 13.1915 2.39598C11.8249 1.9801 10.3767 1.90797 8.97545 2.18597C7.57422 2.46397 6.26326 3.08351 5.15888 3.98964C4.05449 4.89577 3.19082 6.06047 2.64449 7.38041C2.09815 8.70035 1.88603 10.1347 2.02696 11.5563C2.16789 12.9779 2.6575 14.3427 3.45236 15.5297C4.24722 16.7167 5.32275 17.6891 6.58355 18.3608C7.84435 19.0324 9.25143 19.3825 10.68 19.38C12.6095 19.3808 14.4833 18.7328 16 17.54L20.13 21.68C20.3423 21.8841 20.6254 21.9981 20.92 21.9981C21.2145 21.9981 21.4976 21.8841 21.71 21.68C21.9125 21.465 22.0227 21.1792 22.0171 20.8839C22.0115 20.5886 21.8905 20.3072 21.68 20.1ZM6.10997 15.24C5.05272 14.1837 4.39441 12.7935 4.2472 11.3063C4.1 9.81906 4.47301 8.32679 5.30269 7.08374C6.13236 5.84068 7.36737 4.92375 8.79729 4.48917C10.2272 4.05458 11.7636 4.12922 13.1446 4.70038C14.5257 5.27154 15.666 6.30388 16.3712 7.6215C17.0765 8.93913 17.3031 10.4605 17.0124 11.9265C16.7217 13.3925 15.9318 14.7123 14.7771 15.6611C13.6224 16.6099 12.1745 17.129 10.68 17.13C9.83143 17.1306 8.99109 16.9639 8.20695 16.6396C7.42282 16.3153 6.71026 15.8397 6.10997 15.24Z"/>
                             </svg>
@@ -29,7 +29,7 @@
                     </div>
                     <!-- /.header-search-button -->
                     <div class="header-search-clear">
-                        <button>
+                        <button type="button">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M13.4158 12.0041L18.7158 6.71409C18.9041 6.52579 19.0099 6.27039 19.0099 6.00409C19.0099 5.73779 18.9041 5.4824 18.7158 5.29409C18.5275 5.10579 18.2721 5 18.0058 5C17.7395 5 17.4841 5.10579 17.2958 5.29409L12.0058 10.5941L6.7158 5.29409C6.52749 5.10579 6.2721 5 6.0058 5C5.7395 5 5.4841 5.10579 5.2958 5.29409C5.10749 5.4824 5.00171 5.73779 5.00171 6.00409C5.00171 6.27039 5.10749 6.52579 5.2958 6.71409L10.5958 12.0041L5.2958 17.2941C5.20207 17.3871 5.12768 17.4977 5.07691 17.6195C5.02614 17.7414 5 17.8721 5 18.0041C5 18.1361 5.02614 18.2668 5.07691 18.3887C5.12768 18.5105 5.20207 18.6211 5.2958 18.7141C5.38876 18.8078 5.49936 18.8822 5.62122 18.933C5.74308 18.9838 5.87379 19.0099 6.0058 19.0099C6.13781 19.0099 6.26852 18.9838 6.39038 18.933C6.51223 18.8822 6.62284 18.8078 6.7158 18.7141L12.0058 13.4141L17.2958 18.7141C17.3888 18.8078 17.4994 18.8822 17.6212 18.933C17.7431 18.9838 17.8738 19.0099 18.0058 19.0099C18.1378 19.0099 18.2685 18.9838 18.3904 18.933C18.5122 18.8822 18.6228 18.8078 18.7158 18.7141C18.8095 18.6211 18.8839 18.5105 18.9347 18.3887C18.9855 18.2668 19.0116 18.1361 19.0116 18.0041C19.0116 17.8721 18.9855 17.7414 18.9347 17.6195C18.8839 17.4977 18.8095 17.3871 18.7158 17.2941L13.4158 12.0041Z" fill="#755EC6"/>
                             </svg>
@@ -132,12 +132,13 @@
                     </svg>
                 </div>
                 <!-- /.search-result-title -->
+
                 <div class="search-result-content">
                     <div class="row">
                         {% for k in range(1, 2) %}
                             <div class="search-result-content-col">
                                 {% for i in range(1, 4) %}
-                                    <a href="#modal-game" data-fancybox class="search-result-content-item">
+                                    <a href="#modal-game-1" data-fancybox data-touch='false' class="search-result-content-item">
                                         <div class="search-result-content-item-img">
                                             <img src="/src/img/content/catalog/{{ i }}.png" srcset="/src/img/content/catalog/{{ i }}@2x.png 2x" alt="img">
                                         </div>
@@ -171,46 +172,124 @@
     <!-- /.search-result-board -->
     <div class="search-result-board search-result-board-full">
         <div class="container">
-            <div class="search-result-wrap">
+            <div class="search-result-wrap--full">
                 <div class="search-result-title-big">
                     Star Battles
                 </div>
                 <!-- /.search-result-title-big -->
                 <div class="search-result-quantity">
-                    Найдено: <span>9</span>
+                    Найдено: <span>4</span>
                 </div>
                 <!-- /.search-result-quantity -->
-                <div class="search-result-content">
-                    <div class="row">
-                        {% for k in range(1, 2) %}
-                            <div class="search-result-content-col">
-                                {% for i in range(1, 3) %}
-                                    <a href="#modal-game" data-fancybox class="search-result-content-item">
-                                        <div class="search-result-content-item-img">
+                <div class="search-result-content-big">
+                    <div class="catalog-wrap">
+                        {% for i in range(1, 4) %}
+                            <div class="catalog-item">
+                                <div class="catalog-card">
+                                    <div class="catalog-card-image">
+                                        <a href="#modal-game-{{ i }}" data-fancybox data-touch='false'>
                                             <img src="/src/img/content/catalog/{{ i }}.png" srcset="/src/img/content/catalog/{{ i }}@2x.png 2x" alt="img">
-                                        </div>
-                                        <!-- /.search-result-content-item-img -->
-                                        <div class="search-result-content-item-text">
-                                            <div class="search-result-content-item-text-title">
-                                                Football Heads 2
+                                        </a>
+                                        {% if i == 1 or i == 20 %}
+                                            <div class="catalog-card-image-label catalog-card-image-label--soon">
+                                                скоро
                                             </div>
-                                            <!-- /.search-result-content-item-text-title -->
-                                            <div class="search-result-content-item-text-category">
-                                                Спорт
+                                            <!-- /.catalog-card-image-label -->
+                                        {% endif %}
+                                        {% if i == 3 or i == 10 or i == 19 %}
+                                            <div class="catalog-card-image-label catalog-card-image-label--new">
+                                                новинка
                                             </div>
-                                            <!-- /.search-result-content-item-text-category -->
+                                            <!-- /.catalog-card-image-label -->
+                                        {% endif %}
+                                    </div>
+                                    <!-- /.catalog-card-image -->
+                                    <div class="catalog-card-description">
+                                        <a href="#modal-game-{{ i }}" data-fancybox data-touch='false' class="catalog-card-description-title">
+                                            Football Heads
+                                        </a>
+                                        <!-- /.catalog-card-description-title -->
+                                        <div class="catalog-card-description-category">
+                                            Спорт
                                         </div>
-                                        <!-- /.search-result-content-item-text -->
-                                    </a>
-                                    <!-- /.search-result-content-item -->
-                                {% endfor %}
+                                        <!-- /.catalog-card-description-category -->
+                                        <div class="catalog-card-description-footer">
+                                            {% if i != 1 %}
+                                                <div class="catalog-card-description-footer-play">
+                                                    <a href="#" class="btn btn--small btn--play">
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M7 21.0001C6.83586 20.9992 6.67444 20.958 6.53 20.8801C6.37032 20.795 6.2367 20.6683 6.14336 20.5133C6.05003 20.3583 6.00048 20.181 6 20.0001V4.00006C6.00048 3.81915 6.05003 3.64177 6.14336 3.4868C6.2367 3.33183 6.37032 3.20508 6.53 3.12006C6.68202 3.03229 6.85446 2.98608 7.03 2.98608C7.20554 2.98608 7.37798 3.03229 7.53 3.12006L19.53 11.1201C19.6661 11.2115 19.7777 11.3351 19.8548 11.4798C19.9319 11.6246 19.9722 11.7861 19.9722 11.9501C19.9722 12.1141 19.9319 12.2755 19.8548 12.4203C19.7777 12.565 19.6661 12.6886 19.53 12.7801L7.53 20.7801C7.37862 20.9036 7.19437 20.9801 7 21.0001ZM8 5.87006V18.1301L17.2 12.0001L8 5.87006Z" fill="white"/>
+                                                        </svg>
+                                                        играть
+                                                    </a>
+                                                    <!-- /.btn -->
+                                                </div>
+                                                <!-- /.catalog-card-description-footer-play -->
+                                                <div class="catalog-card-description-footer-about">
+                                                    <a href="#modal-game-{{ i }}" data-fancybox data-touch='false'>
+                                                        <span>Об игре</span>
+                                                        <svg width="42" height="42"><path d="M21 16.5a1.5 1.5 0 00-1.5 1.5v11a1.5 1.5 0 003 0V18a1.5 1.5 0 00-1.5-1.5zM19.62 13.57a1.3 1.3 0 00.14.26c.048.085.109.163.18.23.072.069.149.132.23.19l.26.14.28.08H21c.1.01.2.01.3 0l.28-.08.26-.14.22-.19c.074-.067.138-.145.19-.23.053-.083.1-.17.14-.26.037-.09.064-.184.08-.28.01-.096.01-.194 0-.29a1.52 1.52 0 00-.44-1.06l-.22-.19-.26-.14-.28-.08a1.473 1.473 0 00-.59 0l-.28.08-.26.14a2.122 2.122 0 00-.23.19A1.52 1.52 0 0019.5 13c-.01.096-.01.194 0 .29.029.098.07.192.12.28zM21 40C10.507 40 2 31.493 2 21H0c0 11.598 9.402 21 21 21zm19-19c0 10.493-8.507 19-19 19v2c11.598 0 21-9.402 21-21zM21 2c10.493 0 19 8.507 19 19h2C42 9.402 32.598 0 21 0zm0-2C9.402 0 0 9.402 0 21h2C2 10.507 10.507 2 21 2z" fill="#755ec6"/></svg>
+                                                    </a>
+                                                </div>
+                                                <!-- /.catalog-card-description-footer-about -->
+                                            {% endif %}
+                                            {% if i == 1 %}
+                                                <div class="catalog-card-description-footer-about-single">
+                                                    <a href="#modal-game-{{ i }}" data-fancybox data-touch='false' class="btn btn--small">
+                                                        Об игре
+                                                    </a>
+                                                    <!-- /.btn -->
+                                                </div>
+                                                <!-- /.catalog-card-description-footer-about-single -->
+                                            {% endif %}
+                                        </div>
+                                        <!-- /.catalog-card-description-footer -->
+                                    </div>
+                                    <!-- /.catalog-card-description -->
+                                </div>
+                                <!-- /.catalog-card -->
                             </div>
-                            <!-- /.search-result-content-col -->
+                            <!-- /.catalog-item -->
                         {% endfor %}
                     </div>
-                    <!-- /.row -->
+                    <!-- /.catalog-wrap -->
                 </div>
-                <!-- /.search-result-content -->
+                <!-- /.search-result-content-big -->
+            </div>
+            <!-- /.search-result-wrap -->
+        </div>
+        <!-- /.container -->
+    </div>
+    <!-- /.search-result-board -->
+    <div class="search-result-board search-result-board-404">
+        <div class="container">
+            <div class="search-result-wrap">
+                <div class="search-result-title-big search-result-title-big--result">
+                    Star Battles
+                </div>
+                <!-- /.search-result-title-big -->
+                <div class="search-result-quantity">
+                    Найдено: <span>0</span>
+                </div>
+                <!-- /.search-result-quantity -->
+                <div class="search-result-board-404-content">
+                    <div class="search-result-board-404-content-image">
+                        <img src="/src/img/design/element/404.svg" alt="img">
+                    </div>
+                    <!-- /.search-result-board-404-content-image -->
+                    <div class="search-result-board-404-content-text">
+                        <div class="search-result-board-404-content-text-title">
+                            Жаль, но мы ничего не нашли
+                        </div>
+                        <!-- /.search-result-board-404-content-text-title -->
+                        <div class="search-result-board-404-content-text-description">
+                            Попробуйте изменить запрос и повторите поиск
+                        </div>
+                        <!-- /.search-result-board-404-content-text-description -->
+                    </div>
+                    <!-- /.search-result-board-404-content-text -->
+                </div>
+                <!-- /.search-result-board-404-content -->
             </div>
             <!-- /.search-result-wrap -->
         </div>

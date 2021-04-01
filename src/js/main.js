@@ -120,41 +120,96 @@ $(document).ready(function () {
         $('.header-search-btn').addClass('hide');
     });
     $('.header-search input').on('focusout', function () {
-        $('.search-result').removeClass('active');
+        var text = $(this).val();
+        if (text !== ''){
+
+        }
+        if( $('.search-result-board-full').hasClass('active')){
+            console.log('форма не отправлена')
+        } else {
+            // console.log('форма  отправлена')
+            $('.search-result').removeClass('active');
+            $('.header-search').removeClass('active');
+            $('.header-lang').removeClass('hide');
+            $('.header-logo').removeClass('hide');
+            $('.header-search-btn').removeClass('hide');
+        }
+    });
+});
+
+function myFocusout(){
+    if( $('.search-result-board-full').hasClass('active')){
+        console.log('форма не отправлена')
+    } else {
         $('.header-search').removeClass('active');
         $('.header-lang').removeClass('hide');
         $('.header-logo').removeClass('hide');
         $('.header-search-btn').removeClass('hide');
-        if( $('.search-result-board-full').hasClass('active')){
-            console.log('форма не отправлена')
-        } else {
-            console.log('форма  отправлена')
-        }
-    });
-});
+    }
+}
+function myFocusin(){
+    if( $('.search-result').hasClass('active')){} else $('.search-result').addClass('active');
+    if( $('.header-search').hasClass('active')){} else $('.header-search').addClass('active');
+    if( $('.header-lang').hasClass('active')){} else $('.header-lang').addClass('hide');
+    if( $('.header-logo').hasClass('active')){} else $('.header-logo').addClass('hide');
+    if( $('.header-search-btn').hasClass('active')){} else $('.header-search-btn').addClass('hide');
+    // $('.search-result').addClass('active');
+    // $('.header-search').addClass('active');
+    // $('.header-lang').addClass('hide');
+    // $('.header-logo').addClass('hide');
+    // $('.header-search-btn').addClass('hide');
+}
+
+
 
 $(document).ready(function () {
+    $('.header-search input').on('keypress', function () {
+        $textStart = $(this).val();
+    });
     $('.header-search input').on('keyup', function () {
-        var text = $(this).val();
-        // $('.search-result-board-full').removeClass('active');
-        if(text === 'game'){
-            $('.search-result-board-recommendations').removeClass('active');
-            $('.search-result-board-action').addClass('active');
-        } else {
-            $('.search-result-board-recommendations').addClass('active');
-            $('.search-result-board-action').removeClass('active');
+        // $('.search-result-board-404').removeClass('active');
+        // if( $('.search-result-board-404').hasClass('active')){
+        //     $('.search-result-board-404').removeClass('active');
+        // }
+        $text = $(this).val();
+        if($text == $textStart){
+            // $('.search-result-board-full').removeClass('active');
+            // alert('ничего не изменилось')
         }
-    });
-});
+        else {
+            $('.search-result-board-full').removeClass('active');
+            $('.search-result-board-404').removeClass('active');
+            myFocusin();
+            // alert('ввод изменился')
+            if($text !== ''){
+                if($text === 'game'){
+                    $('.search-result-board-recommendations').removeClass('active');
+                    $('.search-result-board-action').addClass('active');
+                } else {
+                    $('.search-result-board-recommendations').addClass('active');
+                    $('.search-result-board-action').removeClass('active');
+                }
+                $('.header-search').on('submit', function () {
+                    myFocusout();
+                    if($text === 'game'){
+                        $('.search-result-board-recommendations').removeClass('active');
+                        $('.search-result-board-action').removeClass('active');
+                        $('.search-result-board-404').removeClass('active');
+                        $('.search-result-board-full').addClass('active');
+                    } else {
+                        $('.search-result-board-recommendations').removeClass('active');
+                        $('.search-result-board-action').removeClass('active');
+                        $('.search-result-board-full').removeClass('active');
+                        $('.search-result-board-404').addClass('active');
+                        $('.search-result-board-404 .search-result-title-big--result').text($text);
+                    }
+                    return false
+                });
+            } else {
 
-$(document).ready(function () {
-    $('.header-search').on('submit', function () {
-        // var text = $(this).val();
-        // $('.header-search input').blur();
-        $('.search-result-board-recommendations').removeClass('active');
-        $('.search-result-board-action').removeClass('active');
-        $('.search-result-board-full').addClass('active');
-        return false
+            }
+        }
+
     });
 });
 
@@ -261,7 +316,7 @@ $("form").each(function(){
                         $.fancybox.close();
                     }
                     setTimeout(fClose, 3000);
-                    $('input, textarea').each(function () {
+                    $('.modal-support input, .modal-support textarea').each(function () {
                         $(this).val('');
                     })
                 }
