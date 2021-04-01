@@ -402,10 +402,14 @@
     }
     &-footer{
       margin-top: 16px;
-      display: flex;
+      //display: flex;
       justify-content: space-between;
       position: relative;
       z-index: 2;
+      display: none;
+      @include media-breakpoint-down(sm) {
+        display: flex;
+      }
       &-play{}
       &-share{
         &--full{
