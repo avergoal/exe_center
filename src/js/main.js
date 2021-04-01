@@ -161,7 +161,7 @@ $(document).ready(function () {
 
 $(document).ready(function () {
     $('.header-lang-title').on('click', function () {
-        $('.header-lang-list').addClass('active');
+        $('.header-lang-list').toggleClass('active');
     })
     $('.header-lang-list-item').on('click', function () {
         var lang = $(this).data('lang');
