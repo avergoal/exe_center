@@ -16,7 +16,7 @@
     padding: 14px 0;
   }
   &.add-shadow{
-    @include media-breakpoint-down(sm) {
+    @include media-breakpoint-down(lg) {
       box-shadow: 0px 42px 63px rgba(12, 47, 74, 0.0484671), 0px 9.38125px 14.0719px rgba(12, 47, 74, 0.0715329), 0px 2.79304px 4.18956px rgba(12, 47, 74, 0.12);
     }
   }
@@ -41,6 +41,11 @@
       }
       @include media-breakpoint-down(sm) {
         width: 135px;
+      }
+    }
+    &.hide{
+      @include media-breakpoint-down(xs) {
+        display: none;
       }
     }
   }
@@ -70,6 +75,9 @@
         color: #755EC6;
         border: 1px solid #755EC6;
       }
+      &:hover{
+        color: #755EC6;
+      }
     }
   }
   &-search{
@@ -83,8 +91,73 @@
       //left: -12px;
       left: 0;
     }
-    @include media-breakpoint-down(sm) {
-      display: none;
+    &.active{
+      .header-search-wrap{
+        position: absolute;
+        right: -8px;
+        width: 1258px;
+        z-index: 8;
+        @include media-breakpoint-down(xl) {
+          width: 946px;
+          right: 2px;
+        }
+        @include media-breakpoint-down(lg) {
+          right: -85px;
+          width: 700px;
+        }
+        @include media-breakpoint-down(md) {
+          display: block;
+          right: -109px;
+          width: 704px;
+          &:before{
+            content: '';
+            width: 30px;
+            height: 40px;
+            position: absolute;
+            top: 0;
+            left: -10px;
+            background: #fff;
+            //border: 1px solid #000;
+          }
+          @include media-breakpoint-down(sm) {
+            width: 540px;
+            right: -127px;
+          }
+          @include media-breakpoint-down(xs) {
+            width: 100%;
+            right: 0;
+          }
+        }
+      }
+      input{
+        border: 2px solid #755EC6;
+        line-height: 44px;
+        background: #fff;
+        padding-left: 24px;
+      }
+      .header-search-button{
+        left: auto;
+        right: 60px;
+        svg{
+          path{
+            fill: #755EC6;
+          }
+        }
+      }
+      .header-search-clear{
+        display: block;
+        left: auto;
+        right: 12px;
+      }
+      @include media-breakpoint-down(xs) {
+        width: 100%;
+      }
+    }
+    &-wrap{
+      position: relative;
+      @include media-breakpoint-down(md) {
+        display: none;
+      }
     }
     &-input{
       position: absolute;
@@ -113,6 +186,7 @@
       position: absolute;
       top: 0;
       left: 13px;
+      transition: .3s;
       @include media-breakpoint-down(xl) {
         left: 8px;
       }
@@ -120,7 +194,35 @@
         width: 48px;
         height: 48px;
         border-radius: 50%;
-        background: url("/src/img/design/ico/search.svg") center no-repeat;
+        background: transparent;
+        transition: .3s;
+        @include media-breakpoint-down(xl) {
+          width: 40px;
+          height: 40px;
+        }
+        svg{
+          path{
+            fill: #27262D;
+          }
+        }
+        &:hover{
+          opacity: .7;
+        }
+      }
+    }
+    &-clear{
+      position: absolute;
+      top: 0;
+      right: 13px;
+      display: none;
+      @include media-breakpoint-down(xl) {
+        right: 8px;
+      }
+      button{
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: transparent;
         transition: .3s;
         @include media-breakpoint-down(xl) {
           width: 40px;
@@ -129,6 +231,28 @@
         &:hover{
           opacity: .7;
         }
+        svg{
+          path{
+            fill: #755EC6;
+          }
+        }
+      }
+    }
+  }
+  &-search-btn{
+    display: none;
+    margin-left: auto;
+    margin-right: 16px;
+    transition: .3s;
+    &:hover{
+      opacity: .7;
+    }
+    @include media-breakpoint-down(md) {
+      display: block;
+    }
+    &.hide{
+      @include media-breakpoint-down(xs) {
+        display: none;
       }
     }
   }
@@ -139,6 +263,12 @@
     right: -3px;
     @include media-breakpoint-down(xl) {
       margin-top: 6px;
+    }
+    &.hide{
+      visibility: hidden;
+      @include media-breakpoint-down(xs) {
+        display: none;
+      }
     }
     &-title{
       position: relative;
@@ -247,6 +377,198 @@
       }
       span{
         color: #755EC6;
+      }
+    }
+  }
+}
+
+.search-result{
+  position: fixed;
+  width: 100%;
+  top: 80px;
+  left: 0;
+  bottom: 0;
+  z-index: 11;
+  display: none;
+  @include media-breakpoint-down(sm) {
+    top: 56px;
+  }
+  &.active{
+    display: block;
+  }
+  &-overlay{
+    background: rgba(39, 38, 45, 0.72);
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    z-index: 1;
+  }
+  &-board{
+    background: #fff;
+    border-radius: 0px 0px 32px 32px;
+    position: relative;
+    z-index: 2;
+    padding: 32px 0 40px;
+    @include media-breakpoint-down(xl) {
+      padding-top: 18px;
+      padding-bottom: 30px;
+    }
+    @include media-breakpoint-down(md) {
+      padding-top: 21px;
+    }
+    &-recommendations{
+      display: none;
+      &.active{
+        display: block;
+      }
+    }
+    &-action{
+      display: none;
+      &.active{
+        display: block;
+      }
+    }
+  }
+  &-wrap{
+    width: 1304px;
+    margin-left: 296px;
+    //margin: auto;
+    //outline: 1px solid #000;
+    @include media-breakpoint-down(xl) {
+      width: 875px;
+      margin-left: 270px;
+    }
+    @include media-breakpoint-down(lg) {
+      width: 100%;
+      margin-left: 0;
+    }
+    @include media-breakpoint-down(md) {
+      //overflow-y: auto;
+    }
+    @include media-breakpoint-down(sm) {
+      //width: 100%;
+    }
+  }
+  &-title{
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 1.33;
+    letter-spacing: 0.0025em;
+    font-feature-settings: 'pnum' on, 'lnum' on;
+    color: #27262D;
+    margin-bottom: 16px;
+    @include media-breakpoint-down(xl) {
+      font-size: 20px;
+    }
+    @include media-breakpoint-down(sm) {
+      font-size: 16px;
+    }
+    svg{
+      margin-left: 13px;
+    }
+  }
+  &-content{
+    &-col{
+      @include make-col-ready();
+      @include make-col(6);
+      @include media-breakpoint-down(md) {
+        @include make-col(12);
+      }
+    }
+    &-item{
+      display: flex;
+      margin-bottom: 16px;
+      @include media-breakpoint-down(sm) {
+        margin-bottom: 8px;
+      }
+      &:last-of-type{
+        margin-bottom: 0;
+        @include media-breakpoint-down(md) {
+          margin-bottom: 16px;
+        }
+      }
+      &-img{
+        margin-right: 24px;
+        @include media-breakpoint-down(xl) {
+          margin-right: 16px;
+        }
+        @include media-breakpoint-down(md) {
+          margin-right: 24px;
+        }
+        @include media-breakpoint-down(sm) {
+          margin-right: 16px;
+        }
+        img{
+          width: 96px;
+          height: 96px;
+          border-radius: 16px;
+          @include media-breakpoint-down(xl) {
+            width: 80px;
+            height: 80px;
+            border-radius: 12px;
+          }
+          @include media-breakpoint-down(md) {
+            width: 104px;
+            height: 104px;
+            border-radius: 16px;
+          }
+          @include media-breakpoint-down(sm) {
+            width: 72px;
+            height: 72px;
+            border-radius: 12px;
+          }
+        }
+      }
+      &-text{
+        padding-top: 21px;
+        @include media-breakpoint-down(xl) {
+          padding-top: 17px;
+        }
+        @include media-breakpoint-down(md) {
+          padding-top: 25px;
+        }
+        @include media-breakpoint-down(sm) {
+          padding-top: 11px;
+        }
+        &-title{
+          font-weight: 900;
+          font-size: 20px;
+          line-height: 1.4;
+          letter-spacing: 0.0015em;
+          font-feature-settings: 'pnum' on, 'lnum' on, 'liga' off;
+          color: #27262D;
+          margin-bottom: 2px;
+          @include media-breakpoint-down(xl) {
+            font-size: 16px;
+            margin-bottom: 0;
+          }
+          @include media-breakpoint-down(md) {
+            font-size: 20px;
+            margin-bottom: 4px;
+          }
+          @include media-breakpoint-down(sm) {
+            font-size: 16px;
+          }
+        }
+        &-cstegory{
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 1.5;
+          letter-spacing: 0.001em;
+          font-feature-settings: 'pnum' on, 'lnum' on;
+          color: #556980;
+          @include media-breakpoint-down(xl) {
+            font-size: 14px;
+          }
+          @include media-breakpoint-down(md) {
+            font-size: 16px;
+          }
+          @include media-breakpoint-down(sm) {
+            font-size: 14px;
+          }
+        }
       }
     }
   }

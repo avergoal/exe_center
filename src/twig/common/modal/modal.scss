@@ -7,6 +7,21 @@
   box-shadow: 0px 149px 143px rgba(12, 47, 74, 0.12), 0px 33.2811px 31.9409px rgba(12, 47, 74, 0.0715329), 0px 9.90865px 9.50965px rgba(12, 47, 74, 0.0484671);
   border-radius: 32px;
   position: relative;
+  //margin-top: 800px;
+  @include media-breakpoint-down(md) {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 32px 32px 0 0;
+  }
+  @include media-breakpoint-down(sm) {
+    border-radius: 24px 24px 0 0;
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+  }
   @include media-breakpoint-down(xs) {
     padding: 40px 16px;
   }
@@ -83,11 +98,20 @@
   &-about{
     &-text{
       max-width: 705px;
+      @include media-breakpoint-down(lg) {
+        max-width: 550px;
+      }
       @include media-breakpoint-down(md) {
-        padding: 0 40px;
+        padding: 180px 40px 0;
+        max-width: 100%;
       }
       @include media-breakpoint-down(sm) {
-        padding: 0;
+        padding: 80px 0 0;
+      }
+      h3{
+        &:last-of-type{
+          margin-bottom: 10px;
+        }
       }
     }
     &-image{
@@ -95,12 +119,40 @@
       bottom: 0;
       right: 0;
       @include media-breakpoint-down(md) {
-        display: none;
+        bottom: auto;
+        right: auto;
+        top: 0;
+        left: 30px;
+      }
+      @include media-breakpoint-down(sm) {
+        left: 0;
+      }
+      img{
+        @include media-breakpoint-down(sm) {
+          height: 133px;
+        }
+        &:first-of-type{
+          @include media-breakpoint-down(md) {
+            display: none;
+          }
+        }
+        &:last-of-type{
+          display: none;
+          @include media-breakpoint-down(md) {
+            display: block;
+          }
+        }
       }
     }
   }
   &-support{
     &-form{
+      @include media-breakpoint-down(md) {
+        padding: 0 40px;
+      }
+      @include media-breakpoint-down(sm) {
+        padding: 0;
+      }
       &-col{
         @include make-col-ready();
         @include make-col(6);
@@ -108,6 +160,24 @@
           @include make-col(12);
         }
       }
+      &-input{
+        position: relative;
+      }
+      input.error{
+        border: 2px solid #E74C3C;
+      }
+      label.error{
+        position: absolute;
+        left: 0;
+        bottom: 10px;
+        font-size: 10px;
+        line-height: 1;
+        letter-spacing: 0.01em;
+        font-feature-settings: 'pnum' on, 'lnum' on;
+        color: #E74C3C;
+        padding-left: 16px;
+      }
+      label{}
       input, textarea{
         width: 100%;
         background: #FFFFFF;
@@ -119,6 +189,10 @@
         letter-spacing: 0.001em;
         font-feature-settings: 'pnum' on, 'lnum' on;
         color: #27262D;
+        //transition: .3s;
+        @include media-breakpoint-down(sm) {
+          margin-bottom: 24px;
+        }
       }
       input{
         height: 56px;
@@ -132,6 +206,11 @@
       }
       &-action{
         margin-bottom: 24px;
+        .btn{
+          @include media-breakpoint-down(sm) {
+            width: 100%;
+          }
+        }
       }
       &-privacy{}
     }

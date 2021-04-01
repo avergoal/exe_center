@@ -8,7 +8,7 @@ $(document).ready(function(){
         loop: true,
         responsive : {
             0 : {
-                items: 1
+                items: 2
             },
             576 : {
                 items: 2
@@ -65,6 +65,43 @@ $(window).scroll(function() {
     }
 });
 
+$(document).ready(function () {
+    $('.header-search-btn').on('click', function () {
+        $('.search-result').addClass('active');
+        $('.header-search').addClass('active');
+        $('.header-lang').addClass('hide');
+        $('.header-logo').addClass('hide');
+        $('.header-search-btn').addClass('hide');
+    });
+    $('.header-search input').on('focus', function () {
+        $('.search-result').addClass('active');
+        $('.header-search').addClass('active');
+        $('.header-lang').addClass('hide');
+        $('.header-logo').addClass('hide');
+        $('.header-search-btn').addClass('hide');
+    });
+    $('.header-search input').on('focusout', function () {
+        $('.search-result').removeClass('active');
+        $('.header-search').removeClass('active');
+        $('.header-lang').removeClass('hide');
+        $('.header-logo').removeClass('hide');
+        $('.header-search-btn').removeClass('hide');
+    });
+});
+
+$(document).ready(function () {
+    $('.header-search input').on('keyup', function () {
+        var text = $(this).val();
+        if(text === 'game'){
+            $('.search-result-board-recommendations').removeClass('active');
+            $('.search-result-board-action').addClass('active');
+        } else {
+            $('.search-result-board-recommendations').addClass('active');
+            $('.search-result-board-action').removeClass('active');
+        }
+    });
+});
+
 
 $(document).ready(function () {
     $('.header-lang-title').on('click', function () {
@@ -77,6 +114,85 @@ $(document).ready(function () {
         $('.header-lang-list').removeClass('active');
         $('.header-lang-list-item').removeClass('active');
         $(this).addClass('active');
+    })
+});
+
+$(document).ready(function () {
+    $('.catalog-filter-item-simple').each(function (){
+        var item = $(this);
+        item.on('click', function (){
+            $('.catalog-filter-item-simple').removeClass('active');
+            item.addClass('active');
+        });
+    })
+});
+
+$(document).ready(function () {
+   $('.input-wrap').each(function (){
+       var item = $(this);
+       $('input, textarea', item).on('focus', function (){
+         placeholder();
+         $('span', item).addClass('input-focus');
+       });
+   })
+});
+
+function placeholder(){
+    $('.input-wrap').each(function (){
+        var item = $(this);
+        var text = $('input, textarea', item).val();
+        if(text !== ''){
+            // $('span', item).text(text);
+            console.log('пусто');
+        } else {
+            $('span', item).removeClass('input-focus');
+            console.log('не пусто')
+        }
+    })
+}
+
+$("form").each(function(){
+    $(this).validate({
+        rules: {
+            theme: "required",
+            mail: "required",
+            agree: "required",
+        },
+        messages: {
+            theme: "Выберите тему обращения",
+            mail: "Некорректный e-mail",
+            agree: "Выразите согласие <i>на обработку персональных данных</i>"
+        },
+        //
+        submitHandler: function(form) {
+            var action = $(form).attr('action'),
+                post = $(form).serializeArray();
+            $.ajax({
+                url: action,
+                type: 'post',
+                data: post,
+                dataType: 'json',
+                success: function(data) {},
+                complete: function() {
+                    $('.modal-success').addClass('active');
+                    setTimeout("$('.modal-success').removeClass('active');", 3000);
+
+                    $('.request-min-success').addClass('active');
+                    setTimeout("$('.request-min-success').removeClass('active');", 3000);
+
+                    $('.request-form-success').addClass('active');
+                    setTimeout("$('.request-form-success').removeClass('active');", 3000);
+
+                    function fClose(){
+                        $.fancybox.close();
+                    }
+                    setTimeout(fClose, 3000);
+                    $('input, textarea').each(function () {
+                        $(this).val('');
+                    })
+                }
+            });
+        }
     })
 });
 

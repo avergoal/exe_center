@@ -2,6 +2,17 @@ html, body {
   font-family: 'Inter', sans-serif;
 }
 
+main{
+  //overflow-x: hidden;
+}
+
+button{
+  &:focus,
+  &:active{
+    outline: none;
+  }
+}
+
 .container{
   //outline: 1px dashed #000;
   @include media-breakpoint-down(sm) {
@@ -153,11 +164,48 @@ input{
 //}
 
 .compensate-for-scrollbar{
-  .header, .mobile-menu{
+  .header, .mobile-menu, .search-result{
     .container{
       position: relative;
       left: -8.5px;
     }
+  }
+}
+
+.input-wrap{
+  position: relative;
+  span{
+    font-size: 16px;
+    letter-spacing: 0.001em;
+    font-feature-settings: 'pnum' on, 'lnum' on;
+    color: #556980;
+    position: absolute;
+    top: 16px;
+    left: 11px;
+    padding: 0 4px;
+    background: #fff;
+    transition: .3s;
+    pointer-events: none;
+    //border: 1px solid #000;
+    max-width: 95%;
+    display: inline-block;
+    &~input.error{
+      color: #E74C3C;
+    }
+    &.input-focus{
+      font-size: 10px;
+      top: -8px;
+    }
+  }
+}
+
+label.error ~ span.input-focus{
+  //color: #E74C3C;
+}
+
+.fancybox-slide{
+  @include media-breakpoint-down(sm) {
+    //padding: 30px 0 0;
   }
 }
 

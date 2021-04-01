@@ -38,31 +38,47 @@
     <!-- /.modal-about-text -->
     <div class="modal-about-image">
         <img src="/src/img/design/element/modal-about.svg" alt="img">
+        <img src="/src/img/design/element/modal-about-small.svg" alt="img">
     </div>
     <!-- /.modal-about-image -->
 </div>
 <!-- /.modal -->
 
 <div class="modal modal-support" id="modal-support">
-    <h2 class="modal-title">
-        Поддержка
-    </h2>
-    <!-- /.modal-title -->
-    <p>
-        Если вы столкнулись с проблемами в работе портала, напишите нам<br>
-        и мы поможем вам.
-    </p>
-    <div class="modal-support-form">
+    <form class="modal-support-form" autocomplete="off">
+        <h2 class="modal-title">
+            Поддержка
+        </h2>
+        <!-- /.modal-title -->
+        <p>
+            Если вы столкнулись с проблемами в работе портала, напишите нам<br>
+            и мы поможем вам.
+        </p>
         <div class="row">
             <div class="modal-support-form-col">
-                <input type="text" placeholder="Ошибки в работе сайта">
-                <input type="text" placeholder="maxivanov@yandex.ru">
-                <input type="text" placeholder="Максим">
+                <div class="modal-support-form-input input-wrap">
+                    <input type="text" name="theme" id="theme">
+                    <span>Ошибки в работе сайта</span>
+                </div>
+                <!-- /.modal-support-form-input -->
+                <div class="modal-support-form-input input-wrap">
+                    <input type="text" name="mail">
+                    <span>maxivanov@yandex.ru</span>
+                </div>
+                <!-- /.modal-support-form-input -->
+                <div class="modal-support-form-input input-wrap">
+                    <input type="text" name="name">
+                    <span>Максим</span>
+                </div>
+                <!-- /.modal-support-form-input -->
             </div>
             <!-- /.modal-support-form-col -->
             <div class="modal-support-form-col">
-                <textarea placeholder="При переходе в поиск, возникает ошибка когда пытаюсь найти игры"></textarea>
-            </div>
+                <div class="input-wrap">
+                    <textarea name="message"></textarea>
+                    <span>Опишите проблему</span>
+                </div>
+                <!-- /.input-wrap --></div>
             <!-- /.modal-support-form-col -->
         </div>
         <!-- /.row -->
@@ -81,7 +97,7 @@
             </label>
         </div>
         <!-- /.modal-support-form-privacy -->
-    </div>
+    </form>
     <!-- /.modal-support-form -->
 </div>
 <!-- /.modal -->
