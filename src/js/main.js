@@ -174,6 +174,24 @@ $(document).ready(function () {
 });
 
 $(document).ready(function () {
+    $('.catalog-card-description-footer-play .btn').on('click', function () {
+        $('.game').addClass('active');
+        $('html, body').addClass('game-start');
+        return false;
+    })
+    $('.modal-game-header-action-play .btn').on('click', function () {
+        $('.game').addClass('active');
+        $('html, body').addClass('game-start');
+        $.fancybox.close();
+        return false;
+    })
+    $('.game-header-close button').on('click', function () {
+        $('.game').removeClass('active');
+        $('html, body').removeClass('game-start');
+    })
+});
+
+$(document).ready(function () {
     $('.catalog-filter-item-simple').each(function (){
         var item = $(this);
         item.on('click', function (){

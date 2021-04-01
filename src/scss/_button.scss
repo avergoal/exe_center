@@ -12,6 +12,7 @@
   font-feature-settings: 'pnum' on, 'lnum' on;
   color: #FFFFFF;
   transition: .3s;
+  cursor: pointer;
   &--play{
     svg{
       position: relative;
