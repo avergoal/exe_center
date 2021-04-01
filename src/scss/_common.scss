@@ -436,7 +436,7 @@
         @include media-breakpoint-down(sm) {
           margin-bottom: 0;
         }
-        a{
+        //a{
           font-weight: 500;
           font-size: 14px;
           line-height: 1.43;
@@ -446,10 +446,10 @@
           @include media-breakpoint-down(sm) {
             font-size: 12px;
           }
-          &:hover{
-            text-decoration: underline;
-          }
-        }
+          //&:hover{
+          //  text-decoration: underline;
+          //}
+        //}
       }
       &-footer{
         display: flex;

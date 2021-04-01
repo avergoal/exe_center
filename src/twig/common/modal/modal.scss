@@ -14,14 +14,22 @@
     left: 0;
     right: 0;
     bottom: 0;
-    border-radius: 32px 32px 0 0;
+    //border-radius: 32px 32px 0 0;
+    padding: 32px 32px;
+    //@include media-breakpoint-down(md) {
+    //  padding: 32px 32px;
+    //}
   }
-  @include media-breakpoint-down(sm) {
+  @include media-breakpoint-down(md) {
     border-radius: 24px 24px 0 0;
     position: relative;
     left: auto;
     right: auto;
     bottom: auto;
+    margin-bottom: 0!important;
+  }
+  @include media-breakpoint-down(sm) {
+    padding: 16px;
   }
   @include media-breakpoint-down(xs) {
     padding: 40px 16px;
@@ -217,10 +225,24 @@
     }
   }
   &-game{
+    @include media-breakpoint-down(sm) {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      //border-radius: 32px 32px 0 0;
+      padding: 16px;
+      //padding: 32px 32px;
+      //@include media-breakpoint-down(md) {
+      //  padding: 32px 32px;
+      //}
+    }
     &-header{
       display: flex;
       justify-content: space-between;
       padding-bottom: 40px;
+      position: relative;
+      z-index: 2;
       @include media-breakpoint-down(sm) {
         padding-bottom: 16px;
       }
@@ -239,12 +261,50 @@
           }
         }
         &-text{
-          padding-top: 22px;
+          //padding-top: 22px;
           @include media-breakpoint-down(md) {
-            padding-top: 30px;
+            //padding-top: 30px;
           }
           @include media-breakpoint-down(sm) {
-            padding-top: 12px;
+            //padding-top: 12px;
+          }
+          &-label{
+            display: inline-flex;
+            border-radius: 16px;
+            //width: 70px;
+            padding: 0 12px;
+            height: 32px;
+            line-height: 32px;
+            font-weight: 800;
+            font-size: 14px;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            font-feature-settings: 'pnum' on, 'lnum' on;
+            color: #FFFFFF;
+            text-align: center;
+            margin-top: 12px;
+            margin-bottom: 4px;
+            @include media-breakpoint-down(lg) {
+              font-size: 12px;
+              height: 24px;
+              line-height: 24px;
+            }
+            @include media-breakpoint-down(xs) {
+              height: 16px;
+              line-height: 16px;
+              font-size: 10px;
+              margin-top: 2px;
+            }
+            &--soon{
+              background: #E74C3C;
+            }
+            &--new{
+              background: #21B1AC;
+            }
+            &+.modal-game-header-info-text-title{
+              margin-top: -2px;
+              //border: 1px solid #000;
+            }
           }
           &-title{
             font-weight: 900;
@@ -252,6 +312,7 @@
             line-height: 1.5;
             font-feature-settings: 'pnum' on, 'lnum' on;
             color: #27262D;
+            margin-top: 25px;
             @include media-breakpoint-down(md) {
               font-size: 24px;
             }
@@ -260,7 +321,7 @@
             }
           }
           &-category{
-            a{
+            //a{
               font-weight: 500;
               font-size: 18px;
               line-height: 1.44;
@@ -273,27 +334,39 @@
               @include media-breakpoint-down(sm) {
                 font-size: 14px;
               }
-              &:hover{
-                text-decoration: underline;
-              }
-            }
+              //&:hover{
+              //  text-decoration: underline;
+              //}
+            //}
           }
         }
       }
       &-action{
         padding-right: 56px;
         padding-top: 40px;
+        display: flex;
         @include media-breakpoint-down(sm) {
           display: none;
         }
-        &-play{}
-        &-social{}
+        &-play{
+          //margin-right: 16px;
+          .btn--play{
+            svg{
+              top: 11px;
+            }
+          }
+        }
+        &-social{
+          margin-left: 16px;
+        }
       }
     }
     &-screen{
       border-top: 1px solid #9EAFC3;
       padding-top: 40px;
       width: 120%;
+      position: relative;
+      z-index: 1;
       @include media-breakpoint-down(sm) {
         padding-top: 16px;
       }
@@ -325,6 +398,22 @@
       .owl-carousel .owl-item img{
         display: block;
         width: 100%;
+      }
+    }
+    &-footer{
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      &-play{}
+      &-share{
+        &--full{
+          width: 100%;
+          .share-list{
+            width: 100%;
+          }
+        }
       }
     }
   }

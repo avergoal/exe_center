@@ -228,6 +228,25 @@ label.error ~ span.input-focus{
       pointer-events: auto;
     }
   }
+  &--vertical{
+    .share-list{
+      top: -220px;
+    }
+  }
+  &--full{
+    width: 100%;
+    display: flex;
+    .share-title{
+      width: 100%;
+      border-radius: 25px;
+      svg{
+        margin-right: 16px;
+      }
+      span{
+        display: inline-block;
+      }
+    }
+  }
   &-title{
     font-weight: 800;
     font-size: 14px;
@@ -242,7 +261,7 @@ label.error ~ span.input-focus{
     padding: 0 28px 0 16px;
     cursor: pointer;
     transition: .3s;
-    @include media-breakpoint-down(sm) {
+    @include media-breakpoint-down(md) {
       width: 48px;
       height: 48px;
       border-radius: 50%;
@@ -254,12 +273,12 @@ label.error ~ span.input-focus{
     }
     svg{
       margin-right: 12px;
-      @include media-breakpoint-down(sm) {
+      @include media-breakpoint-down(md) {
         margin-right: 0;
       }
     }
     span{
-      @include media-breakpoint-down(sm) {
+      @include media-breakpoint-down(md) {
         display: none;
       }
     }
@@ -276,7 +295,7 @@ label.error ~ span.input-focus{
     padding: 3px 16px;
     border-radius: 24px;
     box-shadow: 0px 42px 63px rgba(12, 47, 74, 0.0484671), 0px 9.38125px 14.0719px rgba(12, 47, 74, 0.0715329), 0px 2.79304px 4.18956px rgba(12, 47, 74, 0.12);
-    @include media-breakpoint-down(sm) {
+    @include media-breakpoint-down(md) {
       width: 270px;
     }
     &:before{
