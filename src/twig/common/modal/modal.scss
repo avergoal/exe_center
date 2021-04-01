@@ -7,6 +7,7 @@
   box-shadow: 0px 149px 143px rgba(12, 47, 74, 0.12), 0px 33.2811px 31.9409px rgba(12, 47, 74, 0.0715329), 0px 9.90865px 9.50965px rgba(12, 47, 74, 0.0484671);
   border-radius: 32px;
   position: relative;
+  overflow-x: hidden;
   //margin-top: 800px;
   @include media-breakpoint-down(md) {
     position: absolute;
@@ -292,6 +293,7 @@
     &-screen{
       border-top: 1px solid #9EAFC3;
       padding-top: 40px;
+      width: 120%;
       @include media-breakpoint-down(sm) {
         padding-top: 16px;
       }
@@ -311,8 +313,10 @@
           margin-bottom: 8px;
         }
       }
-      &-slider{
+      &-slider,
+      &-slider-2{
         .owl-nav{
+          padding-right: 17%;
           @include media-breakpoint-down(sm) {
             display: none;
           }
