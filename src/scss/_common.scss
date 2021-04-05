@@ -206,6 +206,8 @@
 
 .catalog{
   &-filter{
+    position: relative;
+    z-index: 4;
     display: flex;
     margin-bottom: 32px;
     @include media-breakpoint-down(md) {
@@ -264,6 +266,7 @@
     &-item-list{
       position: relative;
       margin-left: 18px;
+      //border: 1px solid #000;
       @include media-breakpoint-down(md) {
         margin-left: 0;
         padding-left: 0;
@@ -281,7 +284,29 @@
           display: none;
         }
       }
+      &.active-2{
+        .catalog-filter-item-list-title{
+          color: #755EC6;
+          svg{
+            path{
+              fill: #755EC6;
+            }
+          }
+        }
+        .catalog-filter-item-list-list{
+          opacity: 1;
+          pointer-events: auto;
+          ul{
+            li{
+              //color: #755EC6;
+            }
+          }
+        }
+      }
       &-title{
+        cursor: pointer;
+        //border: 1px solid #000;
+        padding-bottom: 25px;
         svg{
           position: relative;
           top: -2px;
@@ -292,6 +317,64 @@
             height: 24px;
             left: 0;
             margin-right: 12px;
+          }
+        }
+      }
+      &-list{
+        opacity: 0;
+        pointer-events: none;
+        transition: .3s;
+        padding: 5px 16px;
+        width: 360px;
+        height: 330px;
+        border-radius: 24px;
+        position: absolute;
+        top: 55px;
+        left: 0;
+        background: #fff;
+        box-shadow: 0px 42px 63px rgba(12, 47, 74, 0.0484671), 0px 9.38125px 14.0719px rgba(12, 47, 74, 0.0715329), 0px 2.79304px 4.18956px rgba(12, 47, 74, 0.12);
+        @include media-breakpoint-down(xs) {
+          width: 290px;
+        }
+        ul{
+          height: 100%;
+          margin: 0;
+          padding: 0;
+          list-style: none;
+          overflow-y: scroll;
+          li{
+            position: relative;
+            font-size: 16px;
+            //line-height: 1.5;
+            letter-spacing: 0.001em;
+            font-feature-settings: 'pnum' on, 'lnum' on;
+            color: #27262D;
+            font-weight: 400;
+            cursor: pointer;
+            height: 48px;
+            line-height: 48px;
+            border-bottom: 1px solid #E6EFF9;
+            transition: .3s;
+            &:last-of-type{
+              border-bottom: 0;
+            }
+            &.active{
+              font-weight: 700;
+            }
+            &:hover{
+              font-weight: 700;
+              &:after{
+                opacity: 1;
+              }
+            }
+            &:after{
+              position: absolute;
+              top: 6px;
+              right: 15px;
+              content: url("/src/img/design/ico/done-2.svg");
+              opacity: 0;
+              transition: .3s;
+            }
           }
         }
       }
@@ -307,6 +390,9 @@
     }
     @include media-breakpoint-down(sm) {
       margin: 0 -4px;
+    }
+    &-hidden{
+      display: none;
     }
   }
   &-item{

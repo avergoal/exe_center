@@ -404,6 +404,7 @@
     bottom: 0;
     top: 0;
     z-index: 1;
+    //border: 1px solid red
   }
   &-board{
     background: #fff;
@@ -595,6 +596,13 @@
       flex-wrap: wrap;
       .catalog-wrap{
         width: 100%;
+      }
+      @include media-breakpoint-down(md) {
+        overflow-y: auto;
+        overflow-x: hidden;
+        max-height: calc(100vh - 150px);
+        padding-bottom: 30px;
+        //border: 1px solid #000;
       }
       &-item{
         width: 16.666666666666%;

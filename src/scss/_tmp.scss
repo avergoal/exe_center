@@ -2,6 +2,23 @@
   padding-right: 2px;
   margin: 0 5px 5px 0;
   user-select: none;
+  position: relative;
+  .icr-text{
+    //width: 100%;
+    position: absolute;
+    top: 2px;
+    left: 25px;
+    white-space: nowrap;
+    @include media-breakpoint-down(xs) {
+      white-space: normal;
+    }
+    br{
+      display: none;
+      @include media-breakpoint-down(xs) {
+        display: block;
+      }
+    }
+  }
 }
 
 .icr-item {

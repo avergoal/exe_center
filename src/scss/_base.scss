@@ -43,6 +43,12 @@ input{
   background: rgba(39, 38, 45, 0.72);
 }
 
+.fancybox-slide{
+  @include media-breakpoint-down(sm) {
+    padding: 30px 0 0;
+  }
+}
+
 .fancybox-close-small{
   width: 80px;
   height: 56px;
@@ -326,5 +332,31 @@ label.error ~ span.input-focus{
         top: -2px;
       }
     }
+  }
+}
+.nicescroll-rails{
+  border-radius: 8px;
+}
+//.scroll{
+//  &-wrap{
+//    outline: 1px solid red;
+//    overflow-y: auto;
+//    overflow-x: hidden;
+//  }
+//  &-container{
+//    outline: 1px solid yellow;
+//  }
+//}
+
+.animate-circle{
+  animation: animate-circle 2s;
+}
+
+@keyframes animate-circle {
+  0%{
+    transform: rotate(0);
+  }
+  100%{
+    transform: rotate(360deg);
   }
 }

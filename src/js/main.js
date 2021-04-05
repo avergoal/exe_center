@@ -119,22 +119,32 @@ $(document).ready(function () {
         $('.header-logo').addClass('hide');
         $('.header-search-btn').addClass('hide');
     });
-    $('.header-search input').on('focusout', function () {
-        var text = $(this).val();
-        if (text !== ''){
+    // $('.header-search input').on('focusout', function () {
+    //     var text = $(this).val();
+    //     if (text !== ''){
+    //
+    //     }
+    //     if( $('.search-result-board-full').hasClass('active')){
+    //         console.log('форма не отправлена')
+    //     } else {
+    //         // console.log('форма  отправлена')
+    //         $('.search-result').removeClass('active');
+    //         $('.header-search').removeClass('active');
+    //         $('.header-lang').removeClass('hide');
+    //         $('.header-logo').removeClass('hide');
+    //         $('.header-search-btn').removeClass('hide');
+    //     }
+    // });
 
-        }
-        if( $('.search-result-board-full').hasClass('active')){
-            console.log('форма не отправлена')
-        } else {
-            // console.log('форма  отправлена')
-            $('.search-result').removeClass('active');
-            $('.header-search').removeClass('active');
-            $('.header-lang').removeClass('hide');
-            $('.header-logo').removeClass('hide');
-            $('.header-search-btn').removeClass('hide');
-        }
+    $('.search-result-overlay').on('click', function () {
+        searchClose();
     });
+    // $(document).keydown(function(e) {
+    //     // ESCAPE key pressed
+    //     if(e.which == 27){
+    //         searchClose();
+    //     }
+    // });
 });
 
 function myFocusout(){
@@ -160,6 +170,14 @@ function myFocusin(){
     // $('.header-search-btn').addClass('hide');
 }
 
+function searchClose(){
+    $('.header-search').removeClass('active');
+    $('.header-lang').removeClass('hide');
+    $('.header-logo').removeClass('hide');
+    $('.header-search-btn').removeClass('hide');
+    $('.search-result').removeClass('active');
+}
+
 
 
 $(document).ready(function () {
@@ -171,6 +189,7 @@ $(document).ready(function () {
         // if( $('.search-result-board-404').hasClass('active')){
         //     $('.search-result-board-404').removeClass('active');
         // }
+
         $text = $(this).val();
         if($text == $textStart){
             // $('.search-result-board-full').removeClass('active');
@@ -322,6 +341,45 @@ $("form").each(function(){
                 }
             });
         }
+    })
+});
+
+
+$(window).scroll(function() {
+    if($(window).scrollTop() == $(document).height() - $(window).height()) {
+        $('.catalog-loading').addClass('animate-circle');
+        setTimeout(sayHi, 2000);
+    }
+});
+function sayHi() {
+    $('.catalog-wrap').removeClass('catalog-wrap-hidden')
+}
+
+$(document).ready(function () {
+     $(".catalog-filter-item-list-list ul").niceScroll({
+         cursorwidth: "8px", // cursor width in pixel (you can also write "5px")
+         background: "#E6EFF9", // change css for rail background
+         cursorcolor: "#556980", // change cursor color in hex
+         cursorborder: "0px solid #556980", // css definition for cursor border
+         cursorborderradius: "8px", // border radius in pixel for cursor
+         autohidemode: false, // how hide the scrollbar works, possible values:
+
+     });
+});
+
+$( ".catalog-filter-item-list" ).hover(
+    function() {
+        $( this ).addClass('active-2');
+    }, function() {
+        $( this ).removeClass('active-2');
+    }
+);
+
+$(document).ready(function () {
+    $('.catalog-filter-item-list-list ul li').on('click', function () {
+        var text = $(this).text();
+        $('.catalog-filter-item-list-title span').text(text);
+        $('.catalog-filter-item').removeClass('active-2');
     })
 });
 

@@ -90,7 +90,7 @@
                             {% for k in range(1, 2) %}
                                 <div class="search-result-content-col">
                                     {% for i in range(1, 4) %}
-                                        <a href="#modal-game-1" data-fancybox data-touch='false' class="search-result-content-item">
+                                        <a href="#modal-game-{{ i }}" data-fancybox data-touch='false' class="search-result-content-item">
                                             <div class="search-result-content-item-img">
                                                 <img src="/src/img/content/catalog/{{ i }}.png" srcset="/src/img/content/catalog/{{ i }}@2x.png 2x" alt="img">
                                             </div>
@@ -183,7 +183,7 @@
                 <!-- /.search-result-quantity -->
                 <div class="search-result-content-big">
                     <div class="catalog-wrap">
-                        {% for i in range(1, 4) %}
+                        {% for i in range(1, 9) %}
                             <div class="catalog-item">
                                 <div class="catalog-card">
                                     <div class="catalog-card-image">
