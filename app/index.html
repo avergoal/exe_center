@@ -4,14 +4,14 @@
 <head>
 	<meta charset="utf-8">
 	<meta http-equiv="x-ua-compatible" content="ie=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1 shrink-to-fit=no">
 	<title>EXE instant </title>
 	<meta name="description" content="">
 
 	<link rel="preconnect" href="https://fonts.gstatic.com">
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="css/assets.css?v=461261363">
-	<link rel="stylesheet" href="css/style.css?v=461261363">
+	<link rel="stylesheet" href="css/assets.css?v=924001527">
+	<link rel="stylesheet" href="css/style.css?v=924001527">
 </head>
 
 <body>
@@ -32,7 +32,7 @@
 					<!-- /.header-menu-item -->
 				</nav>
 				<!-- /.header-menu -->
-				<form action="#" method="post" class="header-search">
+				<form action="/" method="post" class="header-search">
 					<div class="header-search-wrap">
 						<div class="header-search-input">
 							<input type="text" placeholder="Поиск игр">
@@ -46,11 +46,17 @@
 							</button>
 						</div>
 						<!-- /.header-search-button -->
-						<div class="header-search-clear">
+						<div class="header-search-close">
 							<button type="button">
 								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 									<path d="M13.4158 12.0041L18.7158 6.71409C18.9041 6.52579 19.0099 6.27039 19.0099 6.00409C19.0099 5.73779 18.9041 5.4824 18.7158 5.29409C18.5275 5.10579 18.2721 5 18.0058 5C17.7395 5 17.4841 5.10579 17.2958 5.29409L12.0058 10.5941L6.7158 5.29409C6.52749 5.10579 6.2721 5 6.0058 5C5.7395 5 5.4841 5.10579 5.2958 5.29409C5.10749 5.4824 5.00171 5.73779 5.00171 6.00409C5.00171 6.27039 5.10749 6.52579 5.2958 6.71409L10.5958 12.0041L5.2958 17.2941C5.20207 17.3871 5.12768 17.4977 5.07691 17.6195C5.02614 17.7414 5 17.8721 5 18.0041C5 18.1361 5.02614 18.2668 5.07691 18.3887C5.12768 18.5105 5.20207 18.6211 5.2958 18.7141C5.38876 18.8078 5.49936 18.8822 5.62122 18.933C5.74308 18.9838 5.87379 19.0099 6.0058 19.0099C6.13781 19.0099 6.26852 18.9838 6.39038 18.933C6.51223 18.8822 6.62284 18.8078 6.7158 18.7141L12.0058 13.4141L17.2958 18.7141C17.3888 18.8078 17.4994 18.8822 17.6212 18.933C17.7431 18.9838 17.8738 19.0099 18.0058 19.0099C18.1378 19.0099 18.2685 18.9838 18.3904 18.933C18.5122 18.8822 18.6228 18.8078 18.7158 18.7141C18.8095 18.6211 18.8839 18.5105 18.9347 18.3887C18.9855 18.2668 19.0116 18.1361 19.0116 18.0041C19.0116 17.8721 18.9855 17.7414 18.9347 17.6195C18.8839 17.4977 18.8095 17.3871 18.7158 17.2941L13.4158 12.0041Z" fill="#755EC6" />
 								</svg>
+							</button>
+						</div>
+						<!-- /.header-search-close -->
+						<div class="header-search-clear">
+							<button type="button">
+								Стереть
 							</button>
 						</div>
 						<!-- /.header-search-clear -->
@@ -1185,26 +1191,43 @@
 		</section>
 		<!-- /.main -->
 
+		<div class="container">
+			<div class="my-dots">
+				<div class="my-dots-item active" data-item='1'></div>
+				<!-- /.my-dots-item -->
+				<div class="my-dots-item" data-item='2'></div>
+				<!-- /.my-dots-item -->
+				<div class="my-dots-item" data-item='3'></div>
+				<!-- /.my-dots-item -->
+			</div>
+			<!-- /.my-dots -->
+		</div>
+		<!-- /.container -->
+
 		<section class="catalog">
 			<div class="container">
 				<div class="catalog-filter">
 					<div class="catalog-filter-simple">
-						<div class="catalog-filter-item catalog-filter-item-simple active">
-							Все игры
+						<div class="catalog-filter-simple-scroll">
+
+							<div class="catalog-filter-item catalog-filter-item-simple active">
+								Все игры
+							</div>
+							<!-- /.catalog-filter-item -->
+							<div class="catalog-filter-item catalog-filter-item-simple">
+								Популярные
+							</div>
+							<!-- /.catalog-filter-item -->
+							<div class="catalog-filter-item catalog-filter-item-simple">
+								Новинки
+							</div>
+							<!-- /.catalog-filter-item -->
+							<div class="catalog-filter-item catalog-filter-item-simple">
+								Скоро выйдут
+							</div>
+							<!-- /.catalog-filter-item -->
 						</div>
-						<!-- /.catalog-filter-item -->
-						<div class="catalog-filter-item catalog-filter-item-simple">
-							Популярные
-						</div>
-						<!-- /.catalog-filter-item -->
-						<div class="catalog-filter-item catalog-filter-item-simple">
-							Новинки
-						</div>
-						<!-- /.catalog-filter-item -->
-						<div class="catalog-filter-item catalog-filter-item-simple">
-							Скоро выйдут
-						</div>
-						<!-- /.catalog-filter-item -->
+						<!-- /.catalog-filter-simple-scroll -->
 					</div>
 					<!-- /.catalog-filter-simple -->
 					<div class="catalog-filter-item catalog-filter-item-list">
@@ -3866,9 +3889,20 @@
 			</p>
 			<div class="row">
 				<div class="modal-support-form-col">
-					<div class="modal-support-form-input input-wrap">
+					<div class="modal-support-form-input modal-support-form-input-select input-wrap">
 						<input type="text" name="theme" id="theme">
-						<span>Ошибки в работе сайта</span>
+						<span>Тема обращения</span>
+						<div class="dropdown">
+							<div class="dropdown-item">Ошибки в работе сайта</div>
+							<!-- /.dropdown-item -->
+							<div class="dropdown-item">Предложение сотрудничества</div>
+							<!-- /.dropdown-item -->
+							<div class="dropdown-item">Другие вопросы и комментарии</div>
+							<!-- /.dropdown-item -->
+							<div class="dropdown-item">Ошибки в играх</div>
+							<!-- /.dropdown-item -->
+						</div>
+						<!-- /.dropdown -->
 					</div>
 					<!-- /.modal-support-form-input -->
 					<div class="modal-support-form-input input-wrap">
@@ -9283,6 +9317,29 @@
 	<!-- /.modal -->
 
 	<!-- /.modal -->
+
+	<div class="modal modal-thk" id="modal-thk">
+		<div class="modal-thk-ico">
+			<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<circle cx="48" cy="48" r="48" fill="#755EC6" />
+				<path d="M41.6805 63.1467C40.9809 63.1437 40.3105 62.866 39.8138 62.3734L27.4405 50C26.9438 49.5004 26.665 48.8245 26.665 48.12C26.665 47.4155 26.9438 46.7397 27.4405 46.24C27.6884 45.9901 27.9833 45.7917 28.3083 45.6563C28.6332 45.5209 28.9818 45.4512 29.3338 45.4512C29.6859 45.4512 30.0344 45.5209 30.3594 45.6563C30.6843 45.7917 30.9793 45.9901 31.2272 46.24L41.6805 56.72L64.7738 33.6267C65.0217 33.3767 65.3167 33.1784 65.6416 33.043C65.9666 32.9076 66.3151 32.8379 66.6672 32.8379C67.0192 32.8379 67.3677 32.9076 67.6927 33.043C68.0177 33.1784 68.3126 33.3767 68.5605 33.6267C69.0572 34.1263 69.3359 34.8022 69.3359 35.5067C69.3359 36.2112 69.0572 36.8871 68.5605 37.3867L43.5738 62.3734C43.3246 62.6205 43.0291 62.816 42.7042 62.9487C42.3793 63.0814 42.0314 63.1487 41.6805 63.1467Z" fill="white" />
+			</svg>
+		</div>
+		<!-- /.modal-thk-ico -->
+		<div class="modal-title">
+			Спасибо за обращение!
+		</div>
+		<!-- /.modal-title -->
+		<p class="modal-thk-text">
+			Мы получили ваше сообщение и в ближайшее время свяжемся с вами<br>
+			по указанному адресу электронной почты.
+		</p>
+		<!-- /.modal-thk-text -->
+	</div>
+	<!-- /.modal -->
+
+	<a href="#modal-thk" class="modal-thk-open" data-fancybox></a>
+	<!-- /.modal-thk-open -->
 	<div class="responsive-marker">
 		<div class="responsive-marker__item responsive-marker__item--xl">xl</div>
 		<!-- /.responsive-marker__item -->
@@ -9306,8 +9363,8 @@
 	</script>
 
 
-	<script src="js/assets.js?v=461261363"></script>
-	<script src="js/main.js?v=461261363"></script>
+	<script src="js/assets.js?v=924001527"></script>
+	<script src="js/main.js?v=924001527"></script>
 
 </body>
 

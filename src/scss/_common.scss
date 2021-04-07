@@ -224,11 +224,15 @@
         width: 100%;
       }
       @include media-breakpoint-down(sm) {
-        overflow: hidden;
+        overflow-x: scroll;
         margin: 0 -15px;
-        padding: 15px 15px 70px 15px;
-        pointer-events: none;
-        margin-bottom: -77px;
+        width: calc(100% + 30px);
+        //pointer-events: none;
+        //margin-bottom: -77px;
+      }
+      &-scroll{
+        display: flex;
+        padding: 15px 15px 15px 15px;
       }
     }
     &-item{
@@ -360,12 +364,15 @@
             }
             &.active{
               font-weight: 700;
-            }
-            &:hover{
-              font-weight: 700;
               &:after{
                 opacity: 1;
               }
+            }
+            &:hover{
+              font-weight: 700;
+              //&:after{
+              //  opacity: 1;
+              //}
             }
             &:after{
               position: absolute;

@@ -56,9 +56,20 @@
         </p>
         <div class="row">
             <div class="modal-support-form-col">
-                <div class="modal-support-form-input input-wrap">
+                <div class="modal-support-form-input modal-support-form-input-select input-wrap">
                     <input type="text" name="theme" id="theme">
-                    <span>Ошибки в работе сайта</span>
+                    <span>Тема обращения</span>
+                    <div class="dropdown">
+                        <div class="dropdown-item">Ошибки в работе сайта</div>
+                        <!-- /.dropdown-item -->
+                        <div class="dropdown-item">Предложение сотрудничества</div>
+                        <!-- /.dropdown-item -->
+                        <div class="dropdown-item">Другие вопросы и комментарии</div>
+                        <!-- /.dropdown-item -->
+                        <div class="dropdown-item">Ошибки в играх</div>
+                        <!-- /.dropdown-item -->
+                    </div>
+                    <!-- /.dropdown -->
                 </div>
                 <!-- /.modal-support-form-input -->
                 <div class="modal-support-form-input input-wrap">
@@ -309,3 +320,26 @@
     <!-- /.modal -->
 {% endfor %}
 <!-- /.modal -->
+
+<div class="modal modal-thk" id="modal-thk">
+    <div class="modal-thk-ico">
+        <svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="48" cy="48" r="48" fill="#755EC6"/>
+            <path d="M41.6805 63.1467C40.9809 63.1437 40.3105 62.866 39.8138 62.3734L27.4405 50C26.9438 49.5004 26.665 48.8245 26.665 48.12C26.665 47.4155 26.9438 46.7397 27.4405 46.24C27.6884 45.9901 27.9833 45.7917 28.3083 45.6563C28.6332 45.5209 28.9818 45.4512 29.3338 45.4512C29.6859 45.4512 30.0344 45.5209 30.3594 45.6563C30.6843 45.7917 30.9793 45.9901 31.2272 46.24L41.6805 56.72L64.7738 33.6267C65.0217 33.3767 65.3167 33.1784 65.6416 33.043C65.9666 32.9076 66.3151 32.8379 66.6672 32.8379C67.0192 32.8379 67.3677 32.9076 67.6927 33.043C68.0177 33.1784 68.3126 33.3767 68.5605 33.6267C69.0572 34.1263 69.3359 34.8022 69.3359 35.5067C69.3359 36.2112 69.0572 36.8871 68.5605 37.3867L43.5738 62.3734C43.3246 62.6205 43.0291 62.816 42.7042 62.9487C42.3793 63.0814 42.0314 63.1487 41.6805 63.1467Z" fill="white"/>
+        </svg>
+    </div>
+    <!-- /.modal-thk-ico -->
+    <div class="modal-title">
+        Спасибо за обращение!
+    </div>
+    <!-- /.modal-title -->
+    <p class="modal-thk-text">
+        Мы получили ваше сообщение и в ближайшее время свяжемся с вами<br>
+        по указанному адресу электронной почты.
+    </p>
+    <!-- /.modal-thk-text -->
+</div>
+<!-- /.modal -->
+
+<a href="#modal-thk" class="modal-thk-open" data-fancybox></a>
+<!-- /.modal-thk-open -->

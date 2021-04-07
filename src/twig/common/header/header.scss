@@ -134,23 +134,43 @@
         line-height: 44px;
         background: #fff;
         padding-left: 24px;
+        padding-right: 170px;
+        @include media-breakpoint-down(sm) {
+          padding-right: 100px;
+        }
       }
       .header-search-button{
         left: auto;
         right: 60px;
+        @include media-breakpoint-down(sm) {
+          display: none;
+        }
         svg{
           path{
             fill: #755EC6;
           }
         }
       }
-      .header-search-clear{
+      .header-search-close{
         display: block;
         left: auto;
         right: 12px;
+        @include media-breakpoint-down(sm) {
+          right: 2px;
+        }
       }
       @include media-breakpoint-down(xs) {
         width: 100%;
+      }
+    }
+    &.edit{
+      .header-search-clear{
+        display: block;
+        left: auto;
+        right: 100px;
+        @include media-breakpoint-down(sm) {
+          right: 35px;
+        }
       }
     }
     &-wrap{
@@ -176,8 +196,9 @@
           height: 40px;
           line-height: 38px;
           font-size: 14px;
-          @include media-breakpoint-down(xl) {
-            padding-left: 55px;
+          padding-left: 55px;
+          &:focus{
+            font-size: 14px;
           }
         }
       }
@@ -210,11 +231,12 @@
         }
       }
     }
-    &-clear{
+    &-close{
       position: absolute;
       top: 0;
       right: 13px;
       display: none;
+      //border: 1px solid #000;
       @include media-breakpoint-down(xl) {
         right: 8px;
       }
@@ -235,6 +257,37 @@
           path{
             fill: #755EC6;
           }
+        }
+      }
+    }
+    &-clear{
+      position: absolute;
+      top: 10px;
+      //right: 100px;
+      display: none;
+      //color: red!important;
+      //border: 1px solid #000;
+      @include media-breakpoint-down(xl) {
+        //right: 8px;
+        top: 7px;
+      }
+      button{
+        //width: 48px;
+        //height: 48px;
+        //border-radius: 50%;
+        font-size: 12px;
+
+        letter-spacing: 0.004em;
+        font-feature-settings: 'pnum' on, 'lnum' on;
+        color: #755EC6;
+        background: transparent;
+        transition: .3s;
+        //@include media-breakpoint-down(xl) {
+        //  width: 40px;
+        //  height: 40px;
+        //}
+        &:hover{
+          opacity: .7;
         }
       }
     }
@@ -388,7 +441,7 @@
   top: 80px;
   left: 0;
   bottom: 0;
-  z-index: 11;
+  z-index: 8;
   display: none;
   @include media-breakpoint-down(sm) {
     top: 56px;

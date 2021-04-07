@@ -118,6 +118,31 @@ input{
   }
 }
 
+
+.my-dots{
+  display: flex;
+  padding-top: 0px;
+  margin-bottom: 17px;
+  @include media-breakpoint-down(sm) {
+    //padding-top: 17px;
+  }
+
+  &-item{
+    width: 8px;
+    height: 8px;
+    background: #9EAFC3;
+    border-radius: 50%;
+    outline: none;
+    margin-right: 4px;
+    &:last-of-type{
+      margin-right: 0;
+    }
+    &.active{
+      background: #755EC6;
+    }
+  }
+}
+
 .owl-nav{
   display: flex;
   justify-content: flex-end;
@@ -178,10 +203,17 @@ input{
 .compensate-for-scrollbar{
   .header, .mobile-menu, .search-result{
     .container{
-      position: relative;
-      left: -8.5px;
+      @include media-breakpoint-up(md) {
+        position: relative;
+        left: -8.5px;
+      }
     }
   }
+}
+
+.fancybox-active{
+  overflow: hidden!important;
+  height: 100vh!important;
 }
 
 .input-wrap{
@@ -211,8 +243,8 @@ input{
   }
 }
 
-label.error ~ span.input-focus{
-  //color: #E74C3C;
+input.error + label.error + span.input-focus{
+  color: #E74C3C;
 }
 
 .fancybox-slide{
@@ -358,5 +390,57 @@ label.error ~ span.input-focus{
   }
   100%{
     transform: rotate(360deg);
+  }
+}
+
+.modal-support-form-input-select{
+  position: relative;
+  &:after{
+    content: url("/src/img/design/ico/dropdown-down.svg");
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    pointer-events: none;
+  }
+  &.active{
+    &:after{
+      top: 10px;
+      transform: rotate(180deg);
+    }
+  }
+  input{}
+}
+
+.dropdown{
+  display: none;
+  position: absolute;
+  top: 63px;
+  width: 100%;
+  left: 0;
+  z-index: 4;
+  background: #fff;
+  box-shadow: 0px 42px 63px rgba(12, 47, 74, 0.0484671), 0px 9.38125px 14.0719px rgba(12, 47, 74, 0.0715329), 0px 2.79304px 4.18956px rgba(12, 47, 74, 0.12);
+  border-radius: 24px;
+  padding: 8px 16px;
+  &.active{
+    display: block;
+  }
+  &-item{
+    cursor: pointer;
+    font-size: 16px;
+    letter-spacing: 0.001em;
+    font-feature-settings: 'pnum' on, 'lnum' on;
+    color: #27262D;
+    height: 48px;
+    line-height: 48px;
+    border-bottom: 1px solid #E6EFF9;
+    transition: .3s;
+    &:last-of-type{
+      border-bottom: 0;
+    }
+    &:hover{
+      font-weight: 700;
+    }
   }
 }

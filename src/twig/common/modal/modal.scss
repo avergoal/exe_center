@@ -198,6 +198,15 @@
         @include media-breakpoint-down(sm) {
           margin-bottom: 24px;
         }
+        &:focus{
+          border: 2px solid #755EC6;
+          &.error{
+            border: 2px solid #E74C3C;
+          }
+          &+span.input-focus{
+            color: #755EC6;
+          }
+        }
       }
       input{
         height: 56px;
@@ -421,6 +430,38 @@
           .share-list{
             width: 100%;
           }
+        }
+      }
+    }
+  }
+  &-thk{
+    max-width: 840px;
+    @include media-breakpoint-down(md) {
+      border-radius: 24px;
+    }
+    &-ico{
+      margin-bottom: 40px;
+      @include media-breakpoint-down(xl) {
+        margin-bottom: 32px;
+      }
+      @include media-breakpoint-down(md) {
+        margin-bottom: 24px;
+      }
+      @include media-breakpoint-down(sm) {
+        margin-bottom: 16px;
+      }
+      svg{
+        @include media-breakpoint-down(xl) {
+          width: 80px;
+          height: 80px;
+        }
+        @include media-breakpoint-down(md) {
+          width: 64px;
+          height: 64px;
+        }
+        @include media-breakpoint-down(md) {
+          width: 48px;
+          height: 48px;
         }
       }
     }
