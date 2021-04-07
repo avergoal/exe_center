@@ -298,6 +298,12 @@ $(document).ready(function () {
         $.fancybox.close();
         return false;
     })
+    $('.modal-game-footer-play .btn').on('click', function () {
+        $('.game').addClass('active');
+        $('html, body').addClass('game-start');
+        $.fancybox.close();
+        return false;
+    })
     $('.game-header-close button').on('click', function () {
         $('.game').removeClass('active');
         $('html, body').removeClass('game-start');
