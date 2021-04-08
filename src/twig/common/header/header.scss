@@ -131,7 +131,7 @@
       }
       input{
         border: 2px solid #755EC6;
-        line-height: 44px;
+        line-height: 36px;
         background: #fff;
         padding-left: 24px;
         padding-right: 170px;
@@ -156,7 +156,7 @@
         left: auto;
         right: 12px;
         @include media-breakpoint-down(sm) {
-          right: 2px;
+          right: 10px;
         }
       }
       @include media-breakpoint-down(xs) {
@@ -167,9 +167,10 @@
       .header-search-clear{
         display: block;
         left: auto;
-        right: 100px;
+        right: 110px;
         @include media-breakpoint-down(sm) {
-          right: 35px;
+          top: 6px;
+          right: 45px;
         }
       }
     }

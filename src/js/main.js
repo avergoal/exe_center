@@ -165,6 +165,8 @@ $(document).ready(function () {
 
     $('.search-result-overlay').on('click', function () {
         searchClose();
+        $('.header-search-input input').val('');
+        $('.header-search').removeClass('edit');
     });
     // $(document).keydown(function(e) {
     //     // ESCAPE key pressed
@@ -248,18 +250,21 @@ $(document).ready(function () {
                 }
                 $('.header-search').on('submit', function () {
                     myFocusout();
+                    $('.header-search').removeClass('edit');
                     // alert('dsf');
                     if($text === 'game'){
                         $('.search-result-board-recommendations').removeClass('active');
                         $('.search-result-board-action').removeClass('active');
                         $('.search-result-board-404').removeClass('active');
                         $('.search-result-board-full').addClass('active');
+                        // $('.header-search-input input').val('');
                     } else {
                         $('.search-result-board-recommendations').removeClass('active');
                         $('.search-result-board-action').removeClass('active');
                         $('.search-result-board-full').removeClass('active');
                         $('.search-result-board-404').addClass('active');
                         $('.search-result-board-404 .search-result-title-big--result').text($text);
+                        // $('.header-search-input input').val('');
                     }
                     return false
                 });
@@ -315,8 +320,15 @@ $(document).ready(function () {
         return false
     });
     $('.header-search-close button').on('click', function (){
-        searchClose();
+        $('.header-search-input input').val('');
         $('.header-search').removeClass('edit');
+        searchClose();
+
+        $('.search-result-board-recommendations').addClass('active');
+        $('.search-result-board-action').removeClass('active');
+        $('.search-result-board-full').removeClass('active');
+        $('.search-result-board-404').removeClass('active');
+
     })
 });
 
@@ -480,19 +492,3 @@ $(document).ready(function () {
     });
 });
 
-// ============== Debug ===============
-function res() {
-    var winW = $(window).width();
-    var winH = $(window).height();
-    var resolution = winW + 'x' + winH;
-    $('.resolution-marker').text(resolution);
-}
-
-$( document ).ready(function() {
-    res();
-});
-
-$(window).on('resize', function () {
-    res();
-});
-// ============  End Debug ============
