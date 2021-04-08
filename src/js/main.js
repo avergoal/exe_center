@@ -470,6 +470,7 @@ $(document).ready(function () {
     })
 });
 
+
 $(document).ready(function () {
     $('.modal-support-form-input-select input').on('click', function () {
         $('.dropdown').addClass('active')
