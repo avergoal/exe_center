@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exe TAP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="topline">
+        <span class="badge">v4 build</span>
+        <span class="badge badge-soft">hypercasual web</span>
+      </div>
+      <h1>Exe TAP ⚡</h1>
+      <p class="hero-sub">Arcade Neon Edition • build 2026.05.27</p>
+
+      <section class="progress-wrap">
+        <div class="progress-label">Раунд</div>
+        <div class="progress-track"><div id="timeProgress" class="progress-fill"></div></div>
+      </section>
+
+      <section class="stats">
+        <div>Время: <span id="timeLeft">30</span>с</div>
+        <div>Счёт: <span id="score">0</span></div>
+        <div>Монеты: <span id="coins">0</span></div>
+        <div>Лучший счёт: <span id="bestScore">0</span></div>
+      </section>
+
+      <button id="tapBtn" class="tap-btn">TAP!</button>
+
+      <section class="controls">
+        <button id="startBtn">Старт</button>
+        <button id="rewardBtn">Rewarded Ad (+120)</button>
+        <button id="interstitialBtn">Interstitial</button>
+        <button id="dailyBtn">Ежедневный бонус (+200)</button>
+      </section>
+
+      <section class="shop">
+        <h2>Магазин</h2>
+        <button data-item="x2_boost">Купить x2 буст (200 монет)</button>
+        <button data-item="remove_ads">IAP: Remove Ads</button>
+        <button data-item="coin_pack_500">IAP: Coin Pack +500</button>
+      </section>
+
+      <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
+      <p id="message" class="message"></p>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
